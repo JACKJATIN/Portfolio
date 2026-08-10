@@ -2,492 +2,524 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <meta
+      name="description"
+      content="Jatin Jangid - Software Engineer specializing in data engineering, AWS cloud platforms, backend systems, automation, and cybersecurity-aware development."
+    />
+    <title>Jatin Jangid | Software Engineer - Data & Cloud</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
-    <nav id="desktop-nav">
-      <div class="logo">Jatin Jangid</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#work-experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Jatin Jangid</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
-          <li><a href="#work-experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Jatin Jangid</h1>
-        <p class="section__text__p2">Python Developer/CyberSecurity Enthusiast</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('assets/JatinJangid_2020UEC2596_Resume_Dec_2024.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/jatinjangid17/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/JACKJATIN'"
-          />
-        </div>
-      </div>
-      
-    </section>
-    
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>1 year <br />Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>Bachelors of Technology<br />Electronics and Communication Engineering</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              Welcome to my portfolio! I'm Jatin Jangid, a dedicated technologist experienced in cybersecurity and software development. With a Bachelor's in Electronics and Communication Engineering, I'm passionate about leveraging technology to create secure and innovative solutions. My proficiency spans programming languages like Python and frameworks like Django. Achievements include publications and certifications in cybersecurity. Let's connect and innovate together!
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#skills'"
-      />
-    </section>
-    <section id="skills">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Skills</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>R language</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C/C++</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Tools & Frameworks</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Linux</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MicrosoftOffice</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>BurpSuite</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Cisco PKT Tracer</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Django</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Flask</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>FastApi</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Power Bi</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-    src="./assets/arrow.png"
-    alt="Arrow icon"
-    class="icon arrow"
-    onclick="location.href='#work-experience'"
-  />
-</section>
-  <section id="work-experience">
-        <p class="section__text__p1">Here Are My</p>
-        <h1 class="title">Work Experiences</h1>
-        <div class="work-experience-details">
-          <div class="work-experience-item">
-            <div class="pill-shape-container">
-              <div class="company-info">
-                <h3 class="company-name">Bharat Heavy Electricals Limited, BHEL</h3>
-                <p class="experience-date">June 19, 2023 - July 31, 2023</p>
-              </div>
-              <div class="company-logo">
-                <img src="assets\bhel.png" alt="BHEL Logo">
-              </div>
-            </div>
-            <div class="experience-description">
-              <h4 class="experience-title">Cyber SOC Intern</h4>
-              <p class="experience-detail">Collaborating as a cybersecurity and IT intern in the N.O.C. Office CDT (Corporate Digital Transformation) at B.H.E.L. Noida performing monitoring and sandbox testing of various ERP solutions.</p>
-            </div>
-          </div>
-          
-          <div class="work-experience-item">
-            <div class="pill-shape-container">
-              <div class="company-info">
-                <h3 class="company-name">Intelligence Fusion & Strategic Operations, IFSO of Delhi Police</h3>
-                <p class="experience-date">June 5, 2023 - June 16, 2023</p>
-              </div>
-              <div class="company-logo">
-                <img src="assets\ifso.png" alt="IFSO Logo">
-              </div>
-            </div>
-            <div class="experience-description">
-              <h4 class="experience-title">Cyber Security Intern</h4>
-              <p class="experience-detail">Contributed as a cybersecurity and digital forensics intern, leading a cyber awareness project. Gained experience in various digital forensics techniques and data analysis tools.</p>
-            </div>
-          </div>
-          <div class="work-experience-item">
-            <div class="pill-shape-container">
-              <div class="company-info">
-                <h3 class="company-name">Tech Legit</h3>
-                <p class="experience-date">May 2020 - July 2021</p>
-              </div>
-              <div class="company-logo">
-                <img src="assets\techlegit.png" alt="Tech Legit Logo">
-              </div>
-            </div>
-            <div class="experience-description">
-              <h4 class="experience-title">Content Creator and Video Editor</h4>
-              <p class="experience-detail">As a proactive member of the Media Production team, I created and edited tech-related content for diverse platforms, with a focus on YouTube. My work aimed to raise public awareness and provide valuable information to the audience.</p>
-            </div>
-          </div>
-        </div>
-        <img
-    src="./assets/arrow.png"
-    alt="Arrow icon"
-    class="icon arrow"
-    onclick="location.href='#projects'"
-  />
-</section>
-  <section id="projects">
-      <p class="section__text__p1">"Discover My Recent Endeavors"</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">DevSearch</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/JACKJATIN/DevSearch-By-Jack'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://devsearch-by-jack.onrender.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-            <p class="project-description">
-              Empowering developers with a dynamic Django platform for project showcasing, messaging, and community-driven ranking, leveraging Amazon S3, Render, and Django.
-            </p>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">RealEstate Price Estimation</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/JACKJATIN/Real-Estate-Price-Prediction'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://realestate-price-estimator.onrender.com'"
-              >
-                Live Demo
-              </button>
-            </div>
-            <p class="project-description">
-              This project is a web-based house price prediction application that estimates property values using input features such as area, bedrooms, and amenities.
-            </p>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">TNP Alerts</h2>
-            <div class="btn-container">
-              
-            </div>
-            <p class="project-description">
-              Innovatively crafted TNP Placement Alerts on WhatsApp using Python, Google Cloud, and Twilio, while seamlessly implementing automatic deadline event creation in Google Calendar.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:examplemail@gmail.com">jatinjangid.work@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/jatinjangid17/">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
+    <div class="bg-service-icons" aria-hidden="true">
+      <img src="assets/aws-icons/Arch_Amazon-Simple-Storage-Service_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_Amazon-Redshift_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_AWS-Fargate_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_Amazon-CloudFront_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" alt="" />
+      <img src="assets/aws-icons/Arch_AWS-Identity-and-Access-Management_64.svg" alt="" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Jatin Jangid home">
+        <span class="brand-mark">JJ</span>
+        <span>Jatin Jangid</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <p>Copyright &#169; 2024 Jatin Jangid. All Rights Reserved.</p>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Software Engineer - Data & Cloud</p>
+          <h1>Building reliable cloud data platforms for regulated enterprise systems.</h1>
+          <p class="hero-copy">
+            I work across AWS data engineering, backend applications, automation, DevOps,
+            and production support for life sciences and healthcare technology environments.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Work</a>
+            <a class="button secondary" href="assets/JatinJangid_Resume_Updated.pdf" target="_blank" rel="noreferrer">
+              Resume
+            </a>
+          </div>
+          <div class="tech-marquee" aria-label="Core technologies">
+            <span><img src="assets/aws-icons/Arch_Amazon-Simple-Storage-Service_64.svg" alt="" />S3</span>
+            <span><img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />Glue</span>
+            <span><img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" />Lambda</span>
+            <span><img src="assets/aws-icons/Arch_Amazon-Redshift_64.svg" alt="" />Redshift</span>
+            <span><img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" alt="" />Aurora</span>
+            <span><img src="assets/aws-icons/Arch_AWS-Fargate_64.svg" alt="" />Fargate</span>
+            <span><img src="assets/aws-icons/Arch_Amazon-CloudFront_64.svg" alt="" />CloudFront</span>
+            <span><img src="assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" alt="" />CloudWatch</span>
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />Salesforce</span>
+            <span><img src="https://cdn.simpleicons.org/python/3776AB" alt="" />Python</span>
+            <span><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" />Databricks</span>
+            <span><img src="https://cdn.simpleicons.org/react/149ECA" alt="" />React</span>
+          </div>
+          <div class="hero-stats" aria-label="Professional highlights">
+            <article>
+              <strong>7M+</strong>
+              <span>daily records processed</span>
+            </article>
+            <article>
+              <strong>&lt;20 min</strong>
+              <span>modernized ETL runtime</span>
+            </article>
+            <article>
+              <strong>4</strong>
+              <span>production ETL interfaces</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="systems-panel" aria-label="Profile summary">
+          <div class="panel-topline">
+            <span>Production Systems</span>
+            <strong>Live</strong>
+          </div>
+          <div class="profile-row">
+            <div class="profile-frame">
+              <img src="assets/profile-pic.png" alt="Jatin Jangid" />
+            </div>
+          <div>
+            <p class="panel-name">Jatin Jangid</p>
+              <p class="panel-role">Data Engineering | Backend Systems | DevOps | Security-aware Delivery</p>
+            </div>
+          </div>
+          <div class="systems-map" aria-label="Engineering focus areas">
+            <article>
+              <img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />
+              <span>Data</span>
+              <strong>Glue, PySpark, Redshift</strong>
+            </article>
+            <article>
+              <img src="https://cdn.simpleicons.org/fastapi/009688" alt="" />
+              <span>Backend</span>
+              <strong>FastAPI, React, Aurora</strong>
+            </article>
+            <article>
+              <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="" />
+              <span>DevOps</span>
+              <strong>Actions, SAM, CloudFormation</strong>
+            </article>
+            <article>
+              <img src="assets/aws-icons/Arch_AWS-Identity-and-Access-Management_64.svg" alt="" />
+              <span>Security</span>
+              <strong>IAM, RBAC, PII/PHI</strong>
+            </article>
+          </div>
+          <div class="pipeline-visual" aria-hidden="true">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />Salesforce</span>
+            <i></i>
+            <span><img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />AWS Glue</span>
+            <i></i>
+            <span><img src="assets/aws-icons/Arch_Amazon-Redshift_64.svg" alt="" />Redshift</span>
+          </div>
+          <div class="system-metrics">
+            <div><span>Runtime</span><strong>&lt;20m</strong></div>
+            <div><span>Rows/day</span><strong>7M+</strong></div>
+            <div><span>Interfaces</span><strong>4</strong></div>
+          </div>
+          <div class="availability">Open to Software, Data & Cloud roles</div>
+          <div class="profile-links">
+            <a href="mailto:jatinjangid.work@gmail.com">Email</a>
+            <a href="https://github.com/JACKJATIN" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/jatinjangid17/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Engineer with a data-platform mindset and security foundation.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am a System Engineer in the Prime role at Tata Consultancy Services,
+              working as a Data and Cloud Engineer for a US-based global life sciences
+              and pharmaceutical enterprise client. My work spans ETL modernization,
+              production automation, backend services, CI/CD, access control, and
+              regulated data handling, with active use of Claude and generative AI
+              tooling to speed up testing, documentation, and engineering workflows.
+            </p>
+            <p>
+              Before moving into enterprise data and cloud engineering, I built a
+              foundation in cybersecurity through SOC and digital forensics internships,
+              which helps me think carefully about monitoring, access, PII/PHI handling,
+              and operational reliability.
+            </p>
+          </div>
+          <div class="education-card">
+            <span class="card-label">Education</span>
+            <h3>B.Tech. Electronics & Communication Engineering</h3>
+            <p>Netaji Subhas University of Technology, New Delhi</p>
+            <strong>CGPA 7.8 / 10</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Current enterprise work and cybersecurity foundation.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item featured">
+            <div class="timeline-meta">
+              <span>10 Apr 2025 - Present</span>
+              <span>Noida, India</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Tata Consultancy Services</h3>
+              <p class="role">System Engineer - Prime Role, Data and Cloud Engineer</p>
+              <ul>
+                <li>
+                  <strong>Data Engineering:</strong> Modernized Informatica PowerCenter
+                  and Informatica Cloud workflows into AWS Glue and PySpark pipelines.
+                </li>
+                <li>
+                  <strong>ETL Performance:</strong> Built 4 Salesforce, Workday, S3, and
+                  Redshift interfaces processing 7M+ daily records, cutting 4-6 hour
+                  weekly jobs to daily runs under 20 minutes.
+                </li>
+                <li>
+                  <strong>Backend and Automation:</strong> Built Lambda, Graph API,
+                  Azure AD, and SharePoint automation for 300-500 PowerPoint decks in
+                  under 1 minute.
+                </li>
+                <li>
+                  <strong>Cloud and DevOps:</strong> Developing a React and FastAPI
+                  vendor portal on Aurora, RBAC, ECS Fargate, CloudFront, GitHub Actions,
+                  SAM, and CloudFormation.
+                </li>
+                <li>
+                  <strong>Production and AI:</strong> Supported PII/PHI validation,
+                  ServiceNow automation, CloudWatch/Splunk logging, voice-bot data prep,
+                  Claude-assisted testing, and RAG-based learning systems.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span>Jun 2023 - Aug 2023</span>
+              <span>Noida, India</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Bharat Heavy Electricals Limited</h3>
+              <p class="role">Cyber SOC Intern</p>
+              <p>
+                Monitored cybersecurity incidents and anomalies in a Network Operations
+                Center environment, supported ERP sandbox testing, and assisted with
+                incident documentation and response planning.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span>Jun 2023</span>
+              <span>New Delhi, India</span>
+            </div>
+            <div class="timeline-content">
+              <h3>IFSO, Delhi Police</h3>
+              <p class="role">Cyber Security Intern</p>
+              <p>
+                Worked on cyber-awareness and digital forensics learning activities,
+                including data analysis, incident reporting, and research on security tools.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools I use to build, ship, and support production systems.</h2>
+        </div>
+
+        <div class="skill-groups">
+          <article>
+            <div class="skill-title">
+              <img src="https://cdn.simpleicons.org/python/3776AB" alt="" />
+              <h3>Languages</h3>
+            </div>
+            <div class="tags">
+              <span>Python</span><span>SQL</span><span>PySpark</span><span>HTML</span><span>R</span><span>C/C++</span>
+            </div>
+          </article>
+          <article>
+            <div class="skill-title">
+              <img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />
+              <h3>AWS & Data</h3>
+            </div>
+            <div class="tags">
+              <span>Amazon S3</span><span>AWS Glue</span><span>AWS Lambda</span><span>Amazon Redshift</span><span>Aurora PostgreSQL</span><span>IAM</span><span>CloudWatch</span>
+            </div>
+          </article>
+          <article>
+            <div class="skill-title">
+              <img src="https://cdn.simpleicons.org/fastapi/009688" alt="" />
+              <h3>Backend & DevOps</h3>
+            </div>
+            <div class="tags">
+              <span>FastAPI</span><span>React</span><span>ECS Fargate</span><span>CloudFront</span><span>GitHub Actions</span><span>SAM</span><span>CloudFormation</span>
+            </div>
+          </article>
+          <article>
+            <div class="skill-title">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />
+              <h3>Enterprise Integrations</h3>
+            </div>
+            <div class="tags">
+              <span>Salesforce</span><span>Workday</span><span>ServiceNow</span><span>Azure AD</span><span>SharePoint</span><span>Microsoft Graph API</span>
+            </div>
+          </article>
+          <article>
+            <div class="skill-title">
+              <img src="https://cdn.simpleicons.org/splunk/000000" alt="" />
+              <h3>Security & Monitoring</h3>
+            </div>
+            <div class="tags">
+              <span>Splunk</span><span>RBAC</span><span>PII/PHI</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span><span>Kali Linux</span>
+            </div>
+          </article>
+          <article>
+            <div class="skill-title">
+              <img src="https://cdn.simpleicons.org/anthropic/191919" alt="" />
+              <h3>GenAI & AI Tooling</h3>
+            </div>
+            <div class="tags">
+              <span>Claude</span><span>Generative AI</span><span>RAG Systems</span><span>AI-assisted Testing</span><span>Knowledge Bases</span><span>Prompting</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work across web, data, automation, and hardware.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="assets/project-1.png" alt="DevSearch project preview" />
+            <div>
+              <span class="project-type">Django Platform</span>
+              <h3>DevSearch</h3>
+              <div class="logo-stack" aria-label="Technologies used">
+                <img src="https://cdn.simpleicons.org/django/092E20" alt="Django" />
+                <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" />
+                <img src="assets/aws-icons/Arch_Amazon-Simple-Storage-Service_64.svg" alt="Amazon S3" />
+              </div>
+              <p>
+                Developer project showcase with profiles, messaging, ranking, PostgreSQL,
+                Amazon S3, and Render deployment.
+              </p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-2.png" alt="Real estate prediction project preview" />
+            <div>
+              <span class="project-type">Machine Learning</span>
+              <h3>Real Estate Price Prediction</h3>
+              <div class="logo-stack" aria-label="Technologies used">
+                <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />
+                <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="Scikit-learn" />
+                <img src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas" />
+              </div>
+              <p>
+                Web application that estimates property values from input features using
+                Python, preprocessing, model training, and deployment workflows.
+              </p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-3.png" alt="TNP alerts automation preview" />
+            <div>
+              <span class="project-type">Automation</span>
+              <h3>TNP Alerts</h3>
+              <div class="logo-stack" aria-label="Technologies used">
+                <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />
+                <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud" />
+                <img src="https://cdn.simpleicons.org/twilio/F22F46" alt="Twilio" />
+              </div>
+              <p>
+                Python utility for WhatsApp placement alerts using Google Cloud, Twilio,
+                and automatic deadline creation in Google Calendar.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section credentials-section">
+        <div class="section-heading">
+          <p class="eyebrow">Credentials</p>
+          <h2>Verified credentials.</h2>
+        </div>
+
+        <div class="credentials-board">
+          <a class="credential-card primary-credential" href="https://www.credly.com/badges/ba6f22f3-048a-4d1f-8f14-e2032d780fbf" target="_blank" rel="noreferrer">
+            <div class="credential-icon">
+              <img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" />
+            </div>
+            <div>
+              <span>Cloud Certification</span>
+              <h3>AWS Certified Developer - Associate</h3>
+              <p>Validates AWS application development, deployment, security, and operational knowledge.</p>
+            </div>
+            <strong>2026</strong>
+          </a>
+
+          <a class="credential-card" href="assets/databricks-certification.pdf" target="_blank" rel="noreferrer">
+            <div class="credential-icon">
+              <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" />
+            </div>
+            <div>
+              <span>Data Platform</span>
+              <h3>Databricks E1 Certification</h3>
+              <p>Enterprise training credential through Tata Consultancy Services.</p>
+            </div>
+            <strong>2026</strong>
+          </a>
+
+          <a class="credential-card" href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-T1YI6Q28BP.png" target="_blank" rel="noreferrer">
+            <div class="credential-icon">
+              <img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="" />
+            </div>
+            <div>
+              <span>Security</span>
+              <h3>TryHackMe Advent of Cyber</h3>
+              <p>Hands-on cybersecurity practice across fundamentals, investigation, and defensive concepts.</p>
+            </div>
+            <strong>2024</strong>
+          </a>
+
+          <a class="credential-card" href="https://www.udemy.com/certificate/UC-3fd647f8-7d03-4aad-b164-1eeabe7109f2/" target="_blank" rel="noreferrer">
+            <div class="credential-icon">
+              <img src="https://cdn.simpleicons.org/django/092E20" alt="" />
+            </div>
+            <div>
+              <span>Backend</span>
+              <h3>Python Django Complete Course</h3>
+              <p>Project-focused backend development and web application training.</p>
+            </div>
+            <strong>2024</strong>
+          </a>
+
+          <a class="credential-card achievement-card" href="https://ijrar.org/papers/IJRAR24B2282.pdf" target="_blank" rel="noreferrer">
+            <div class="credential-icon text-icon">ML</div>
+            <div>
+              <span>Publication</span>
+              <h3>Machine Learning in Real Estate</h3>
+              <p>Published research in the International Journal of Research and Analytical Review.</p>
+            </div>
+            <strong>Apr 2024</strong>
+          </a>
+
+          <article class="credential-card achievement-card">
+            <div class="credential-icon text-icon">81</div>
+            <div>
+              <span>Assessment</span>
+              <h3>TCS National Qualifier Test</h3>
+              <p>Scored 81.51% in the IT track.</p>
+            </div>
+            <strong>Apr 2024</strong>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-icon text-icon">R</div>
+            <div>
+              <span>Data Analytics</span>
+              <h3>Foundation of R Software</h3>
+              <p>NPTEL training covering R programming foundations for analysis workflows.</p>
+            </div>
+            <strong>2023</strong>
+          </article>
+
+          <a class="credential-card" href="https://www.credly.com/badges/a5c55808-2981-49f7-b4d0-d3738d425ec3?source=linked_in_profile" target="_blank" rel="noreferrer">
+            <div class="credential-icon">
+              <img src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="" />
+            </div>
+            <div>
+              <span>Cybersecurity</span>
+              <h3>Cisco Introduction to Cyber Security</h3>
+              <p>Credential covering cybersecurity fundamentals, threats, and defensive concepts.</p>
+            </div>
+            <strong>2021</strong>
+          </a>
+
+          <a class="credential-card" href="https://insidesherpa.s3.amazonaws.com/completion-certificates/Goldman%20Sachs/NPdeQ43o8P9HJmJzg_Goldman%20Sachs_qRQ7wnxfprejFTxKb_1631139349956_completion_certificate.pdf" target="_blank" rel="noreferrer">
+            <div class="credential-icon text-icon">GS</div>
+            <div>
+              <span>Security Program</span>
+              <h3>Goldman Sachs Engineering Virtual Program</h3>
+              <p>Completed practical security task work focused on cracking leaked passwords.</p>
+            </div>
+            <strong>2021</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build reliable data and cloud systems.</h2>
+          <p>
+            I am open to software engineering, data engineering, cloud engineering,
+            and security-aware backend roles.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:jatinjangid.work@gmail.com">Email Me</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/jatinjangid17/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a class="button secondary" href="https://github.com/JACKJATIN" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Copyright © 2026 Jatin Jangid. All rights reserved.</p>
+      <a href="#home">Back to top</a>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
