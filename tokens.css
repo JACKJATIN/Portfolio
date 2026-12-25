@@ -1,0 +1,99 @@
+/*
+  Iso Rack: tokens
+  A white page over a faint square grid. Bold black grotesk headlines, short grey lines, mono labels for specs,
+  and isometric hardware drawn in fine grey hairlines. Red-orange is the only colour: indicator lights, the data
+  dots that travel the wires, and the main button.
+
+  Fonts (free on Google Fonts):
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@400;500;600;800&family=Reddit+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+*/
+:root {
+  /* Surfaces */
+  --ir-paper: #ffffff;
+  --ir-grid-line: #eef0f2;
+  --ir-grid-size: 32px;
+  --ir-panel: #f7f8f9;
+  --ir-paper-glass: rgba(255, 255, 255, 0.9);
+
+  /* Text */
+  --ir-ink: #0e0f11;
+  --ir-text: #26292e;
+  --ir-muted: #5f656c;
+  --ir-faint: #737980;
+  --ir-ghost: #8a9097;
+
+  /* Hairlines */
+  --ir-rule: #dde0e4;
+  --ir-rule-strong: #c3c7cc;
+  --ir-rule-ink: #0e0f11;
+
+  /* Drawing */
+  --ir-draw: #7c8289;
+  --ir-draw-soft: #b2b7bd;
+  --ir-draw-dark: #50565d;
+  --ir-face-top: #ffffff;
+  --ir-face-front: #fbfbfc;
+  --ir-face-side: #f1f2f4;
+  --ir-recess: #e7e9ec;
+  --ir-port: #c1c6cc;
+  --ir-led-off: #d2d5d9;
+
+  /* The one colour */
+  --ir-signal: #ef4b1c;
+  --ir-signal-deep: #c63a10;
+  --ir-signal-pale: #f8c6b5;
+  --ir-signal-wash: #fdefe9;
+  --ir-on-signal: #ffffff;
+
+  /* Photos are grey, so the signal stays the only colour */
+  --ir-photo-filter: grayscale(1) contrast(1.06) brightness(1.03);
+
+  /* Fonts */
+  --ir-font-head: 'Hubot Sans', 'Helvetica Neue', Arial, sans-serif;
+  --ir-font-text: 'Hubot Sans', 'Helvetica Neue', Arial, sans-serif;
+  --ir-font-mono: 'Reddit Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Type scale */
+  --ir-text-hero: clamp(46px, 6.2vw, 92px);
+  --ir-text-h1: clamp(42px, 5.4vw, 80px);
+  --ir-text-h2: clamp(32px, 3.6vw, 52px);
+  --ir-text-h3: 21px;
+  --ir-text-figure: clamp(40px, 4.6vw, 68px);
+  --ir-text-lead: 19px;
+  --ir-text-body: 16px;
+  --ir-text-small: 14px;
+  --ir-text-mono: 12px;
+  --ir-text-micro: 11px;
+  --ir-track-head: -0.035em;
+  --ir-track-mono: 0.06em;
+  --ir-weight-head: 800;
+  --ir-line-head: 0.94;
+  --ir-line-text: 1.55;
+
+  /* Shape */
+  --ir-radius: 3px;
+  --ir-radius-0: 0;
+  --ir-hair: 1px;
+  --ir-shadow-pop: 0 1px 0 rgba(14, 15, 17, 0.04), 0 18px 40px -22px rgba(14, 15, 17, 0.28);
+  --ir-focus: 0 0 0 2px var(--ir-paper), 0 0 0 4px var(--ir-signal);
+
+  /* Space */
+  --ir-space-1: 4px;
+  --ir-space-2: 8px;
+  --ir-space-3: 12px;
+  --ir-space-4: 16px;
+  --ir-space-5: 24px;
+  --ir-space-6: 32px;
+  --ir-space-7: 48px;
+  --ir-space-8: 64px;
+  --ir-space-9: 96px;
+  --ir-space-10: 128px;
+  --ir-section: clamp(64px, 7vw, 104px);
+  --ir-container: 1280px;
+  --ir-reading: 680px;
+  --ir-nav-h: 64px;
+
+  /* Motion */
+  --ir-blink: 1.9s;
+  --ir-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
