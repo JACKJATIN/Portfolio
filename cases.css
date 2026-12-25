@@ -71,3 +71,15 @@
 .case-trace p { color: var(--muted); font-size: 12px; margin: 0; }
 .case-board .signal-flow .stage-current { border-color: var(--case-accent); background: #1a3a60; }
 .case-board .signal-flow .stage-complete { border-color: #88b0c88c; }
+
+.brand-icon { object-fit: contain; background: #f4f6f5; padding: 5px; }
+.service-marks { display: flex; gap: 6px; margin-block: 10px; align-items: center; }
+.credential > .brand-icon { width: 48px; height: 48px; padding: 7px; margin-bottom: 12px; }
+.badge-links { display: grid; gap: 10px; margin-top: 15px; }
+.badge-links a { color: var(--case-accent); text-decoration: underline; text-underline-offset: 3px; }
+.aws-strip { grid-template-columns: repeat(5,minmax(0,1fr)); }
+@media (max-width: 680px) { .aws-strip { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (prefers-reduced-motion: no-preference) {
+  .case-entry:is(:hover,:focus-visible) .entry-connector::after { animation: route-packet .8s ease-in-out 2; }
+  @keyframes route-packet { from { left: 0; } to { left: calc(100% - 5px); } }
+}

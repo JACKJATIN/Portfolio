@@ -25,3 +25,7 @@ Use an exploded technical drawing for the cover. The application, pipeline and a
 Keep section links and diagram controls visible on touch screens. Hover emphasizes the target in place. Keyboard focus gets a visible outline. Selected steps retain a label or outline as well as a color change. Completed traces leave the result readable and can be replayed.
 
 The cover opens its layers once and follows a signal through the drawing. Pause holds the current frame. Reduced motion opens on the finished drawing. The reader starts the longer case traces and keeps control of scrolling throughout.
+
+The reference points from the [SheCodes futuristic gallery](https://www.shecodes.io/design-gallery/mood/futuristic) are Hex Tracker’s compact blueprint and Pane Stack’s exploded layers. Service marks sit on neutral plates with a text label or adjacent explanation. Keep each mark with its actual service or issuer.
+
+Marks are sourced from [SVG Logos](https://github.com/gilbarbara/logos), [Simple Icons](https://github.com/simple-icons/simple-icons), [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) and [Ben Coleman’s icon collection](https://github.com/benc-uk/icon-collection). The GuardDuty mark is © Amazon.com, Inc. or its affiliates and comes from [AWS Icons for PlantUML](https://github.com/awslabs/aws-icons-for-plantuml) under [CC BY-ND 2.0](https://creativecommons.org/licenses/by-nd/2.0/).

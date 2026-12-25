@@ -137,13 +137,13 @@
           <article class="route-panel" id="route-platform" data-panel="platform">
             <div class="route-intro"><div><span>HTTPS REQUEST</span><h3>Inside the vendor workspace</h3></div><p>How users reach the application and where their proposal data lives.</p></div>
             <ol class="signal-flow" aria-label="Vendor request path">
-              <li><span class="node-mark" aria-hidden="true">UI</span><strong>React</strong><small>Vendor workspace</small></li>
-              <li><span class="node-mark" aria-hidden="true">ALB</span><strong>Application Load Balancer</strong><small>AWS WAF request filtering</small></li>
-              <li><span class="node-mark" aria-hidden="true">API</span><strong>FastAPI</strong><small>Workflows and roles</small></li>
+              <li><img class="brand-icon" src="assets/marks/react.svg" alt="" width="48" height="48" loading="lazy"><strong>React</strong><small>Vendor workspace</small></li>
+              <li><img class="brand-icon" src="assets/marks/aws-elb.svg" alt="" width="48" height="48" loading="lazy"><strong>Application Load Balancer</strong><small>AWS WAF request filtering</small></li>
+              <li><img class="brand-icon" src="assets/marks/fastapi-icon.svg" alt="" width="48" height="48" loading="lazy"><strong>FastAPI</strong><small>Workflows and roles</small></li>
               <li><img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" alt="" width="48" height="48"><strong>Aurora PostgreSQL</strong><small>Application data</small></li>
             </ol>
             <div class="route-notes">
-              <div><strong>Identity and permissions</strong><p>Auth0 handles sign-in. The backend enforces role-based access, and IAM policies control access to AWS resources.</p></div>
+              <div><strong>Identity and permissions</strong><div class="service-marks" aria-hidden="true"><img class="brand-icon" src="assets/marks/auth0-icon.svg" alt="" width="30" height="30" loading="lazy"></div><p>Auth0 handles sign-in. The backend enforces role-based access, and IAM policies control access to AWS resources.</p></div>
               <div><strong>Accounts and submissions</strong><p>AWS Glue syncs vendor and user records from Salesforce. Uploaded proposal documents go through a scanning step.</p></div>
             </div>
           </article>
@@ -167,14 +167,14 @@
           <article class="route-panel" id="route-export" data-panel="export">
             <div class="route-intro"><div><span>ASYNCHRONOUS EXPORT</span><h3>From a CRM view to a PowerPoint deck</h3></div><p>A queued workflow for generating files and delivering them with controlled access.</p></div>
             <ol class="signal-flow" aria-label="Document export stages">
-              <li><span class="node-mark" aria-hidden="true">CRM</span><strong>Salesforce</strong><small>Request an export</small></li>
-              <li><span class="node-mark" aria-hidden="true">SQS</span><strong>Amazon SQS</strong><small>Queue the request</small></li>
+              <li><img class="brand-icon" src="assets/marks/salesforce.svg" alt="" width="48" height="48" loading="lazy"><strong>Salesforce</strong><small>Request an export</small></li>
+              <li><img class="brand-icon" src="assets/marks/aws-sqs.svg" alt="" width="48" height="48" loading="lazy"><strong>Amazon SQS</strong><small>Queue the request</small></li>
               <li><img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" width="48" height="48"><strong>AWS Lambda</strong><small>Generate the deck</small></li>
-              <li><span class="node-mark" aria-hidden="true">365</span><strong>SharePoint</strong><small>Deliver via Microsoft Graph</small></li>
+              <li><img class="brand-icon" src="assets/marks/sharepoint.svg" alt="" width="48" height="48" loading="lazy"><strong>SharePoint</strong><small>Deliver via Microsoft Graph</small></li>
             </ol>
             <div class="route-notes">
-              <div><strong>Integration</strong><p>API Gateway and Microsoft Entra support the integration between AWS and the Microsoft services.</p></div>
-              <div><strong>Visibility and access</strong><p>Splunk provides API log visibility. The generated SharePoint files are restricted to the intended recipients.</p></div>
+              <div><strong>Integration</strong><div class="service-marks" aria-hidden="true"><img class="brand-icon" src="assets/marks/aws-api-gateway.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="assets/marks/entra.svg" alt="" width="30" height="30" loading="lazy"></div><p>API Gateway and Microsoft Entra support the integration between AWS and the Microsoft services.</p></div>
+              <div><strong>Visibility and access</strong><div class="service-marks" aria-hidden="true"><img class="brand-icon" src="assets/marks/splunk.svg" alt="" width="30" height="30" loading="lazy"></div><p>Splunk provides API log visibility. The generated SharePoint files are restricted to the intended recipients.</p></div>
             </div>
           </article>
         </div>
@@ -183,9 +183,13 @@
           <li><img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" width="38" height="38" alt="">Lambda</li>
           <li><img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" width="38" height="38" alt="">Aurora</li>
           <li><img src="assets/aws-icons/Arch_AWS-Identity-and-Access-Management_64.svg" width="38" height="38" alt="">IAM</li>
-          <li><span class="strip-monogram" aria-hidden="true">SQS</span>SQS</li>
-          <li><span class="strip-monogram" aria-hidden="true">WAF</span>WAF</li>
-        </ul>
+          <li><img class="brand-icon" src="assets/marks/aws-sqs.svg" alt="" width="38" height="38" loading="lazy">SQS</li>
+          <li><img class="brand-icon" src="assets/marks/aws-waf.svg" alt="" width="38" height="38" loading="lazy">WAF</li>
+        <li><img class="brand-icon" src="assets/marks/aws-elb.svg" alt="" width="38" height="38" loading="lazy">ELB</li>
+          <li><img class="brand-icon" src="assets/marks/aws-api-gateway.svg" alt="" width="38" height="38" loading="lazy">API Gateway</li>
+          <li><img class="brand-icon" src="assets/marks/aws-vpc.svg" alt="" width="38" height="38" loading="lazy">VPC</li>
+          <li><img class="brand-icon" src="assets/marks/guardduty.png" alt="" width="38" height="38" loading="lazy">GuardDuty</li>
+          </ul>
       </div>
     </section>
 
@@ -321,42 +325,43 @@
         </div>
         <div class="credential-grid">
           <a class="credential credential-spotlight" href="https://www.credly.com/badges/ba6f22f3-048a-4d1f-8f14-e2032d780fbf">
-            <span aria-hidden="true">AWS</span><small>Amazon Web Services</small>
+            <img class="brand-icon" src="assets/marks/aws.svg" alt="" width="42" height="42" loading="lazy"><small>Amazon Web Services</small>
             <h3>AWS Certified Developer – Associate</h3><p>Cloud development and deployment.</p>
             <span class="credential-action">View credential ↗</span>
           </a>
-          <a class="credential credential-spotlight" href="https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations">
-            <span aria-hidden="true">AI</span><small>Anthropic</small>
-            <h3>Claude Certified Architect – Foundations</h3><p>Listed on my professional profile.</p>
-            <span class="credential-action">View issuer’s badge description ↗</span>
-          </a>
+          <article class="credential credential-spotlight">
+            <img class="brand-icon" src="assets/marks/claude-icon.svg" alt="" width="42" height="42" loading="lazy"><small>Anthropic</small>
+            <h3>Claude architecture credentials</h3>
+            <div class="badge-links"><a href="https://www.credly.com/badges/ba40849b-6394-4228-b9e4-4acd97ac2979">View first badge ↗</a>
+            <a href="https://www.credly.com/badges/e8b9eef4-9d4b-48dd-99e0-b760b826ea11">View second badge ↗</a></div>
+          </article>
           <a class="credential credential-spotlight" href="assets/databricks-certification.pdf">
-            <span aria-hidden="true">DB</span><small>Tata Consultancy Services</small>
+            <img class="brand-icon" src="assets/marks/tcs.svg" alt="" width="42" height="42" loading="lazy"><small>Tata Consultancy Services</small>
             <h3>Databricks E1 Certification</h3><p>Databricks enterprise training credential.</p>
             <span class="credential-action">View certificate PDF ↗</span>
           </a>
           <a class="credential" href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-T1YI6Q28BP.png">
-            <span aria-hidden="true">THM</span><small>TryHackMe</small>
+            <img class="brand-icon" src="assets/marks/tryhackme.svg" alt="" width="42" height="42" loading="lazy"><small>TryHackMe</small>
             <h3>Advent of Cyber</h3><p>Hands-on cybersecurity training.</p>
             <span class="credential-action">View certificate ↗</span>
           </a>
           <a class="credential" href="https://www.udemy.com/certificate/UC-3fd647f8-7d03-4aad-b164-1eeabe7109f2/">
-            <span aria-hidden="true">DJ</span><small>Udemy</small>
+            <img class="brand-icon" src="assets/marks/udemy-icon.svg" alt="" width="42" height="42" loading="lazy"><small>Udemy</small>
             <h3>Python Django Complete Course</h3><p>Backend web application development.</p>
             <span class="credential-action">View certificate ↗</span>
           </a>
           <a class="credential" href="https://www.credly.com/badges/a5c55808-2981-49f7-b4d0-d3738d425ec3">
-            <span aria-hidden="true">CC</span><small>Cisco</small>
+            <img class="brand-icon" src="assets/marks/cisco.svg" alt="" width="42" height="42" loading="lazy"><small>Cisco</small>
             <h3>Introduction to Cyber Security</h3><p>Cybersecurity fundamentals.</p>
             <span class="credential-action">View credential ↗</span>
           </a>
           <a class="credential" href="https://onlinecourses.nptel.ac.in/e-learning/preview/noc23_ma96">
-            <span aria-hidden="true">R</span><small>NPTEL · IIT Kanpur</small>
+            <img class="brand-icon" src="https://nptel.ac.in/assets/nptel_assets/images/nptel-logo.png" alt="" width="42" height="42" loading="lazy"><small>NPTEL · IIT Kanpur</small>
             <h3>Foundations of R Software</h3><p>Statistical computing with R.</p>
             <span class="credential-action">View course ↗</span>
           </a>
           <a class="credential" href="https://insidesherpa.s3.amazonaws.com/completion-certificates/Goldman%20Sachs/NPdeQ43o8P9HJmJzg_Goldman%20Sachs_qRQ7wnxfprejFTxKb_1631139349956_completion_certificate.pdf">
-            <span aria-hidden="true">GS</span><small>Goldman Sachs</small>
+            <img class="brand-icon" src="assets/marks/goldmansachs.svg" alt="" width="42" height="42" loading="lazy"><small>Goldman Sachs</small>
             <h3>Engineering Virtual Program</h3><p>Engineering program completion.</p>
             <span class="credential-action">View certificate PDF ↗</span>
           </a>

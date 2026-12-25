@@ -45,16 +45,16 @@
         <section class="case-lane" aria-label="Application requests">
           <h3>Application requests</h3>
           <ol class="signal-flow" style="--lane-columns: 4" aria-label="Application requests stages">
-            <li><span class="node-mark" aria-hidden="true">UI</span><strong>React</strong><small>Proposal workspace</small></li>
-            <li><span class="node-mark" aria-hidden="true">ALB</span><strong>Application Load Balancer</strong><small>AWS WAF request filtering</small></li>
-            <li><span class="node-mark" aria-hidden="true">API</span><strong>FastAPI</strong><small>Business rules and role checks</small></li>
+            <li><img class="brand-icon" src="../assets/marks/react.svg" alt="" width="48" height="48" loading="lazy"><strong>React</strong><small>Proposal workspace</small></li>
+            <li><img class="brand-icon" src="../assets/marks/aws-elb.svg" alt="" width="48" height="48" loading="lazy"><strong>Application Load Balancer</strong><small>AWS WAF request filtering</small></li>
+            <li><img class="brand-icon" src="../assets/marks/fastapi-icon.svg" alt="" width="48" height="48" loading="lazy"><strong>FastAPI</strong><small>Business rules and role checks</small></li>
             <li><img src="../assets/aws-icons/Arch_Amazon-Aurora_64.svg" width="48" height="48" alt=""><strong>Aurora PostgreSQL</strong><small>Application data</small></li>
           </ol>
         </section>
         <section class="case-lane" aria-label="Vendor and user synchronization">
           <h3>Vendor and user synchronization</h3>
           <ol class="signal-flow" style="--lane-columns: 3" aria-label="Vendor and user synchronization stages">
-            <li><span class="node-mark" aria-hidden="true">CRM</span><strong>Salesforce CRM</strong><small>Vendor and user records</small></li>
+            <li><img class="brand-icon" src="../assets/marks/salesforce.svg" alt="" width="48" height="48" loading="lazy"><strong>Salesforce CRM</strong><small>Vendor and user records</small></li>
             <li><img src="../assets/aws-icons/Arch_AWS-Glue_64.svg" width="48" height="48" alt=""><strong>AWS Glue</strong><small>Incremental sync</small></li>
             <li><img src="../assets/aws-icons/Arch_Amazon-Aurora_64.svg" width="48" height="48" alt=""><strong>Aurora PostgreSQL</strong><small>Workspace data</small></li>
           </ol>
@@ -63,7 +63,7 @@
           <h3>Proposal documents</h3>
           <ol class="signal-flow" style="--lane-columns: 3" aria-label="Proposal documents stages">
             <li><span class="node-mark" aria-hidden="true">DOC</span><strong>Vendor upload</strong><small>Submitted file</small></li>
-            <li><span class="node-mark" aria-hidden="true">SCAN</span><strong>Document scanning</strong><small>GuardDuty scanning</small></li>
+            <li><img class="brand-icon" src="../assets/marks/guardduty.png" alt="" width="48" height="48" loading="lazy"><strong>Document scanning</strong><small>GuardDuty scanning</small></li>
             <li><span class="node-mark" aria-hidden="true">RBAC</span><strong>Authorized reviewer</strong><small>Role-based access</small></li>
           </ol>
         </section>
@@ -73,9 +73,9 @@
       <h2 id="work-title">What I built</h2>
       <div class="case-detail-grid">
         <article><h3>Product ownership</h3><p>I worked directly with business managers, scientists, and project managers. I translated their requirements into proposal, user, and role workflows and produced an internal launch video.</p></article>
-        <article><h3>Identity and infrastructure</h3><p>Auth0 handles application sign-in. FastAPI enforces roles. The AWS infrastructure includes a VPC, Application Load Balancer, WAF, Aurora PostgreSQL, IAM roles, logging, and alarms.</p></article>
-        <article><h3>Delivery and security</h3><p>I integrated Checkmarx with GitHub Actions, used Wiz for vulnerability scanning, and configured OIDC-based AWS deployments. I wrote and ran Playwright tests locally before releases.</p></article>
-        <article><h3>Related document export</h3><p>A separate Salesforce-triggered workflow uses Amazon SQS, AWS Lambda, API Gateway, Microsoft Graph, and Microsoft Entra to generate decks and deliver them to SharePoint with controlled access.</p></article>
+        <article><h3>Identity and infrastructure</h3><div class="service-marks" aria-hidden="true"><img class="brand-icon" src="../assets/marks/auth0-icon.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/aws-vpc.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/aws-waf.svg" alt="" width="30" height="30" loading="lazy"></div><p>Auth0 handles application sign-in. FastAPI enforces roles. The AWS infrastructure includes a VPC, Application Load Balancer, WAF, Aurora PostgreSQL, IAM roles, logging, and alarms.</p></article>
+        <article><h3>Delivery and security</h3><div class="service-marks" aria-hidden="true"><img class="brand-icon" src="../assets/marks/checkmarx.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/github-actions.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/playwright.svg" alt="" width="30" height="30" loading="lazy"></div><p>I integrated Checkmarx with GitHub Actions, used Wiz for vulnerability scanning, and configured OIDC-based AWS deployments. I wrote and ran Playwright tests locally before releases.</p></article>
+        <article><h3>Related document export</h3><div class="service-marks" aria-hidden="true"><img class="brand-icon" src="../assets/marks/salesforce.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/aws-api-gateway.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/entra.svg" alt="" width="30" height="30" loading="lazy"><img class="brand-icon" src="../assets/marks/sharepoint.svg" alt="" width="30" height="30" loading="lazy"></div><p>A separate Salesforce-triggered workflow uses Amazon SQS, AWS Lambda, API Gateway, Microsoft Graph, and Microsoft Entra to generate decks and deliver them to SharePoint with controlled access.</p></article>
       </div>
     </section>
   </main>
