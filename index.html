@@ -1,525 +1,383 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Jatin Jangid - Software Engineer specializing in data engineering, AWS cloud platforms, backend systems, automation, and cybersecurity-aware development."
-    />
-    <title>Jatin Jangid | Software Engineer - Data & Cloud</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <div class="bg-service-icons" aria-hidden="true">
-      <img src="assets/aws-icons/Arch_Amazon-Simple-Storage-Service_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_Amazon-Redshift_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_AWS-Fargate_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_Amazon-CloudFront_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" alt="" />
-      <img src="assets/aws-icons/Arch_AWS-Identity-and-Access-Management_64.svg" alt="" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />
-    </div>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="Jatin Jangid home">
-        <span class="brand-mark">JJ</span>
-        <span>Jatin Jangid</span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071431">
+  <meta name="description" content="Jatin Jangid builds full stack applications, AWS data pipelines, and secure cloud infrastructure. Explore selected engineering work and get in touch.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jatin Jangid — Software Engineer">
+  <meta property="og:description" content="Full stack engineering, DevSecOps, and applied AI.">
+  <meta property="og:url" content="https://jackhijack.com/">
+  <meta property="og:image" content="https://jackhijack.com/assets/profile-pic.png">
+  <link rel="canonical" href="https://jackhijack.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mediaqueries.css">
+  <link rel="stylesheet" href="experience.css">
+  <link rel="stylesheet" href="cases.css">
+  <title>Jatin Jangid — Software Engineer</title>
+  <script src="script.js" defer></script>
+  <script src="experience.js" defer></script>
+  <noscript><style>.hero-drawing { display: none; } .hero-layout { display: flex; }</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">J</span> Jatin Jangid</a>
+      <nav aria-label="Primary">
+        <a href="#case-studies">Work</a>
+        <a href="#architecture">Systems</a>
+        <a href="#journey">Journey</a>
+        <a href="#credentials">Credentials</a>
         <a href="#contact">Contact</a>
       </nav>
+      <a class="header-resume" href="assets/JatinJangid_Resume_Updated.pdf">Résumé <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
 
-      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </header>
-
-    <nav class="mobile-nav" aria-label="Mobile navigation">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <main>
-      <section class="hero" id="home">
+  <main id="main">
+    <section class="hero blueprint-grid" aria-labelledby="hero-title">
+      <div class="hero-layout wrap">
         <div class="hero-content">
-          <p class="eyebrow">Software Engineer - Data & Cloud</p>
-          <h1>Building reliable cloud data platforms for regulated enterprise systems.</h1>
-          <p class="hero-copy">
-            I work across AWS data engineering, backend applications, automation, DevOps,
-            and production support for life sciences and healthcare technology environments.
-          </p>
+          <div class="hero-identity"><img src="assets/jatin-headshot.webp" width="48" height="48" alt=""><div><strong>Jatin Jangid</strong><p>Software engineer · New Delhi</p></div></div>
+          <h1 id="hero-title">Full stack software engineer.</h1>
+          <p class="hero-description">I build production applications, data pipelines, and secure AWS infrastructure for a global life sciences client at TCS.</p>
           <div class="hero-actions">
-            <a class="button primary" href="#projects">View Work</a>
-            <a class="button secondary" href="assets/JatinJangid_Resume_Updated.pdf" target="_blank" rel="noreferrer">
-              Resume
-            </a>
-          </div>
-          <div class="tech-marquee" aria-label="Core technologies">
-            <span><img src="assets/aws-icons/Arch_Amazon-Simple-Storage-Service_64.svg" alt="" />S3</span>
-            <span><img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />Glue</span>
-            <span><img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" />Lambda</span>
-            <span><img src="assets/aws-icons/Arch_Amazon-Redshift_64.svg" alt="" />Redshift</span>
-            <span><img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" alt="" />Aurora</span>
-            <span><img src="assets/aws-icons/Arch_AWS-Fargate_64.svg" alt="" />Fargate</span>
-            <span><img src="assets/aws-icons/Arch_Amazon-CloudFront_64.svg" alt="" />CloudFront</span>
-            <span><img src="assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" alt="" />CloudWatch</span>
-            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />Salesforce</span>
-            <span><img src="https://cdn.simpleicons.org/python/3776AB" alt="" />Python</span>
-            <span><img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" />Databricks</span>
-            <span><img src="https://cdn.simpleicons.org/react/149ECA" alt="" />React</span>
-          </div>
-          <div class="hero-stats" aria-label="Professional highlights">
-            <article>
-              <strong>7M+</strong>
-              <span>daily records processed</span>
-            </article>
-            <article>
-              <strong>&lt;20 min</strong>
-              <span>modernized ETL runtime</span>
-            </article>
-            <article>
-              <strong>4</strong>
-              <span>production ETL interfaces</span>
-            </article>
+            <a class="primary-button" href="#case-studies">See my work <span aria-hidden="true">↓</span></a>
+            <a class="plain-link" href="assets/JatinJangid_Resume_Updated.pdf">View résumé <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <figure class="hero-drawing drawing">
+          <div class="drawing-head"><span>Application architecture</span><button class="drawing-toggle" id="drawing-toggle" type="button" hidden>Pause motion</button></div>
+          <canvas id="hero-canvas" aria-hidden="true"></canvas>
+          <div class="hero-annotation annotation-source" aria-hidden="true"><i></i> Salesforce CRM</div>
+          <div class="hero-annotation annotation-storage" aria-hidden="true"><i></i> AWS infrastructure</div>
+          <figcaption class="drawing-foot"><span><i></i> Application</span><span><i></i> Data</span><span><i></i> Access</span></figcaption>
+        </figure>
+      </div>
+      <dl class="hero-evidence wrap" aria-label="Engineering results">
+        <div><dt>7M+ <small>records / day</small></dt><dd>Production data throughput</dd></div>
+        <div><dt>&lt;20 <small>minutes</small></dt><dd>Modernized ETL runtime</dd></div>
+        <div><dt>3,000+ <small>vendors</small></dt><dd>Supported by the live platform</dd></div>
+      </dl>
+    </section>
 
-        <aside class="systems-panel" aria-label="Profile summary">
-          <div class="panel-topline">
-            <span>Production Systems</span>
-            <strong>Live</strong>
-          </div>
-          <div class="profile-row">
-            <div class="profile-frame">
-              <img src="assets/profile-pic.png" alt="Jatin Jangid" />
-            </div>
-          <div>
-            <p class="panel-name">Jatin Jangid</p>
-              <p class="panel-role">Data Engineering | Backend Systems | DevOps | Security-aware Delivery</p>
-            </div>
-          </div>
-          <div class="systems-map" aria-label="Engineering focus areas">
-            <article>
-              <img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />
-              <span>Data</span>
-              <strong>Glue, PySpark, Redshift</strong>
-            </article>
-            <article>
-              <img src="https://cdn.simpleicons.org/fastapi/009688" alt="" />
-              <span>Backend</span>
-              <strong>FastAPI, React, Aurora</strong>
-            </article>
-            <article>
-              <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="" />
-              <span>DevOps</span>
-              <strong>Actions, SAM, CloudFormation</strong>
-            </article>
-            <article>
-              <img src="assets/aws-icons/Arch_AWS-Identity-and-Access-Management_64.svg" alt="" />
-              <span>Security</span>
-              <strong>IAM, RBAC, PII/PHI</strong>
-            </article>
-          </div>
-          <div class="pipeline-visual" aria-hidden="true">
-            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />Salesforce</span>
-            <i></i>
-            <span><img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />AWS Glue</span>
-            <i></i>
-            <span><img src="assets/aws-icons/Arch_Amazon-Redshift_64.svg" alt="" />Redshift</span>
-          </div>
-          <div class="system-metrics">
-            <div><span>Runtime</span><strong>&lt;20m</strong></div>
-            <div><span>Rows/day</span><strong>7M+</strong></div>
-            <div><span>Interfaces</span><strong>4</strong></div>
-          </div>
-          <div class="availability">Open to Software, Data & Cloud roles</div>
-          <div class="profile-links">
-            <a href="mailto:jatinjangid.work@gmail.com">Email</a>
-            <a href="https://github.com/JACKJATIN" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/jatinjangid17/" target="_blank" rel="noreferrer">LinkedIn</a>
-          </div>
-        </aside>
-      </section>
+    <section class="case-index" id="case-studies" aria-labelledby="cases-title">
+      <div class="wrap">
+        <div class="section-heading" id="work">
+          <h2 id="cases-title">Selected work</h2>
+        </div>
+        <div class="case-index-grid">
+          <a class="case-entry" id="application" href="projects/vendor-platform.html">
+            <div class="case-entry-preview" aria-hidden="true"><span>REACT</span><span class="entry-connector"></span><span>ALB</span><span class="entry-connector"></span><span>API</span><span class="entry-connector"></span><span>DB</span></div>
+            <small>Production</small><h3>Vendor Platform</h3><p>React, FastAPI and Aurora PostgreSQL for research proposals and vendor collaboration.</p>
+            <span class="entry-action">Open case study ↗</span>
+          </a>
+          <a class="case-entry" id="data" href="projects/etl-pipeline.html">
+            <div class="case-entry-preview" aria-hidden="true"><span>SOURCE</span><span class="entry-connector"></span><span>GLUE</span><span class="entry-connector"></span><span>DATA</span></div>
+            <small>Production</small><h3>ETL Pipelines</h3><p>Four legacy interfaces redesigned in AWS Glue and PySpark, processing more than 7 million records daily.</p>
+            <span class="entry-action">Open case study ↗</span>
+          </a>
+          <a class="case-entry" href="projects/expert-review-ai.html">
+            <div class="case-entry-preview" aria-hidden="true"><span>STUDY</span><span class="entry-connector"></span><span>REVIEW</span><span class="entry-connector"></span><span>RATINGS</span></div>
+            <small>In development</small><h3>Expert Review AI</h3><p>A Claude Sonnet 5.5 workspace for study requests, question banks, ratings, and consolidation.</p>
+            <span class="entry-action">Open case study ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-      <section class="section about-section" id="about">
+    <section class="featured-case" id="featured" aria-labelledby="featured-title">
+      <div class="wrap featured-layout">
+        <div class="featured-copy">
+          <p class="eyebrow">Featured project · Life sciences</p>
+          <h2 id="featured-title">A safer way to review proposals.</h2>
+          <p>I built the React and FastAPI workspace where research teams and external vendors review proposals. Try a sample to see how roles and document checks affect a submission.</p>
+          <a class="plain-link" href="projects/vendor-platform.html">Read the platform case study <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="proposal-demo" aria-label="Interactive example of proposal review">
+          <div class="proposal-header"><strong>Proposal review</strong><span>Sample data</span></div>
+          <div class="proposal-body">
+            <div class="proposal-record">
+              <div><span>Proposal 1042</span><h3>Research data submission</h3></div>
+              <p class="proposal-file">study-outline.pdf</p>
+            </div>
+            <ol class="proposal-steps" aria-label="Review steps">
+              <li><button type="button" data-review-index="0" disabled><span aria-hidden="true">01</span> Confirm role</button></li>
+              <li><button type="button" data-review-index="1" disabled><span aria-hidden="true">02</span> Check file</button></li>
+              <li><button type="button" data-review-index="2" disabled><span aria-hidden="true">03</span> Share with reviewer</button></li>
+            </ol>
+            <p class="proposal-status" role="status">Run the sample to see how a proposal reaches its reviewer.</p>
+            <button type="button" class="proposal-play" hidden>Run sample review <span aria-hidden="true">▷</span></button>
+            <noscript><p>In this example, the workspace checks the vendor’s role, scans the attachment, and then makes it available to an authorized reviewer.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="architecture blueprint-grid" id="architecture" aria-labelledby="architecture-title">
+      <div class="wrap">
         <div class="section-heading">
-          <p class="eyebrow">About</p>
-          <h2>Engineer with a data-platform mindset and security foundation.</h2>
+          <p class="eyebrow">AWS architecture</p>
+          <h2 id="architecture-title">Follow the <em>data.</em></h2>
+          <p>Three workflows from my client work. Select one to see how requests and records move through AWS.</p>
         </div>
-        <div class="about-grid">
-          <div class="about-copy">
-            <p>
-              I am a System Engineer in the Prime role at Tata Consultancy Services,
-              working as a Data and Cloud Engineer for a US-based global life sciences
-              and pharmaceutical enterprise client. My work spans ETL modernization,
-              production automation, backend services, CI/CD, access control, and
-              regulated data handling, with active use of Claude and generative AI
-              tooling to speed up testing, documentation, and engineering workflows.
-            </p>
-            <p>
-              Before moving into enterprise data and cloud engineering, I built a
-              foundation in cybersecurity through SOC and digital forensics internships,
-              which helps me think carefully about monitoring, access, PII/PHI handling,
-              and operational reliability.
-            </p>
+        <div class="architecture-console">
+          <div class="console-head">
+            <div class="route-buttons" aria-label="Choose a workflow" hidden>
+              <button type="button" data-route="platform" aria-controls="route-platform" aria-pressed="true">Vendor platform</button>
+              <button type="button" data-route="pipeline" aria-controls="route-pipeline" aria-pressed="false">ETL pipeline</button>
+              <button type="button" data-route="export" aria-controls="route-export" aria-pressed="false">Document export</button>
+            </div>
+            <button type="button" class="route-play" hidden>Animate flow</button>
           </div>
-          <div class="education-card">
-            <span class="card-label">Education</span>
-            <h3>B.Tech. Electronics & Communication Engineering</h3>
-            <p>Netaji Subhas University of Technology, New Delhi</p>
-            <strong>CGPA 7.8 / 10</strong>
-          </div>
+          <article class="route-panel" id="route-platform" data-panel="platform">
+            <div class="route-intro"><div><span>HTTPS REQUEST</span><h3>Inside the vendor workspace</h3></div><p>How users reach the application and where their proposal data lives.</p></div>
+            <ol class="signal-flow" aria-label="Vendor request path">
+              <li><span class="node-mark" aria-hidden="true">UI</span><strong>React</strong><small>Vendor workspace</small></li>
+              <li><span class="node-mark" aria-hidden="true">ALB</span><strong>Application Load Balancer</strong><small>AWS WAF request filtering</small></li>
+              <li><span class="node-mark" aria-hidden="true">API</span><strong>FastAPI</strong><small>Workflows and roles</small></li>
+              <li><img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" alt="" width="48" height="48"><strong>Aurora PostgreSQL</strong><small>Application data</small></li>
+            </ol>
+            <div class="route-notes">
+              <div><strong>Identity and permissions</strong><p>Auth0 handles sign-in. The backend enforces role-based access, and IAM policies control access to AWS resources.</p></div>
+              <div><strong>Accounts and submissions</strong><p>AWS Glue syncs vendor and user records from Salesforce. Uploaded proposal documents go through a scanning step.</p></div>
+            </div>
+          </article>
+          <article class="route-panel" id="route-pipeline" data-panel="pipeline">
+            <div class="route-intro"><div><span>DAILY ETL</span><h3>From intake to transformed records</h3></div><p>Four interfaces built from scratch after retiring the Informatica implementations.</p></div>
+            <ol class="signal-flow" aria-label="Data pipeline stages">
+              <li><span class="node-mark" aria-hidden="true">01</span><strong>Ingest</strong><small>Read source data</small></li>
+              <li><span class="node-mark" aria-hidden="true">02</span><strong>Land &amp; stage</strong><small>Prepare batch inputs</small></li>
+              <li><img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" width="48" height="48"><strong>AWS Glue</strong><small>Transform with PySpark</small></li>
+              <li><span class="node-mark" aria-hidden="true">04</span><strong>Publish</strong><small>Deliver processed records</small></li>
+            </ol>
+            <div class="route-notes">
+              <div><strong>Failure recovery</strong><p>Landing and staging made records easier to trace. Error handling and retries gave failed work a recovery path.</p></div>
+              <div><strong>Production scale</strong><p>More than 7 million records processed daily, with modernized runs finishing in under 20 minutes.</p></div>
+            </div>
+            <div class="runtime-chart" aria-label="ETL runtime comparison">
+              <div><span>Legacy weekly run</span><strong>4–6 hours</strong><i aria-hidden="true"></i></div>
+              <div><span>Modernized daily run</span><strong>Under 20 minutes</strong><i aria-hidden="true"></i></div>
+            </div>
+          </article>
+          <article class="route-panel" id="route-export" data-panel="export">
+            <div class="route-intro"><div><span>ASYNCHRONOUS EXPORT</span><h3>From a CRM view to a PowerPoint deck</h3></div><p>A queued workflow for generating files and delivering them with controlled access.</p></div>
+            <ol class="signal-flow" aria-label="Document export stages">
+              <li><span class="node-mark" aria-hidden="true">CRM</span><strong>Salesforce</strong><small>Request an export</small></li>
+              <li><span class="node-mark" aria-hidden="true">SQS</span><strong>Amazon SQS</strong><small>Queue the request</small></li>
+              <li><img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" width="48" height="48"><strong>AWS Lambda</strong><small>Generate the deck</small></li>
+              <li><span class="node-mark" aria-hidden="true">365</span><strong>SharePoint</strong><small>Deliver via Microsoft Graph</small></li>
+            </ol>
+            <div class="route-notes">
+              <div><strong>Integration</strong><p>API Gateway and Microsoft Entra support the integration between AWS and the Microsoft services.</p></div>
+              <div><strong>Visibility and access</strong><p>Splunk provides API log visibility. The generated SharePoint files are restricted to the intended recipients.</p></div>
+            </div>
+          </article>
         </div>
-      </section>
+        <ul class="aws-strip" aria-label="AWS services used">
+          <li><img src="assets/aws-icons/Arch_AWS-Glue_64.svg" width="38" height="38" alt="">Glue</li>
+          <li><img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" width="38" height="38" alt="">Lambda</li>
+          <li><img src="assets/aws-icons/Arch_Amazon-Aurora_64.svg" width="38" height="38" alt="">Aurora</li>
+          <li><img src="assets/aws-icons/Arch_AWS-Identity-and-Access-Management_64.svg" width="38" height="38" alt="">IAM</li>
+          <li><span class="strip-monogram" aria-hidden="true">SQS</span>SQS</li>
+          <li><span class="strip-monogram" aria-hidden="true">WAF</span>WAF</li>
+        </ul>
+      </div>
+    </section>
 
-      <section class="section" id="experience">
+    <section class="release" id="release" aria-labelledby="release-title">
+      <div class="wrap release-grid" id="security">
         <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2>Current enterprise work and cybersecurity foundation.</h2>
+          <p class="eyebrow">DevSecOps &amp; application security</p>
+          <h2 id="release-title">From pull request<br>to <em>production.</em></h2>
+          <p>Explore the checks I used across code, local testing, deployment, and runtime.</p>
         </div>
-
-        <div class="timeline">
-          <article class="timeline-item featured">
-            <div class="timeline-meta">
-              <span>10 Apr 2025 - Present</span>
-              <span>Noida, India</span>
-            </div>
-            <div class="timeline-content">
-              <h3>Tata Consultancy Services</h3>
-              <p class="role">System Engineer - Prime Role, Data and Cloud Engineer</p>
-              <ul>
-                <li>
-                  <strong>Data Engineering:</strong> Modernized Informatica PowerCenter
-                  and Informatica Cloud workflows into AWS Glue and PySpark pipelines.
-                </li>
-                <li>
-                  <strong>ETL Performance:</strong> Built 4 Salesforce, Workday, S3, and
-                  Redshift interfaces processing 7M+ daily records, cutting 4-6 hour
-                  weekly jobs to daily runs under 20 minutes.
-                </li>
-                <li>
-                  <strong>Backend and Automation:</strong> Built Lambda, Graph API,
-                  Azure AD, and SharePoint automation for 300-500 PowerPoint decks in
-                  under 1 minute.
-                </li>
-                <li>
-                  <strong>Cloud and DevOps:</strong> Developing a React and FastAPI
-                  vendor portal on Aurora, RBAC, ECS Fargate, CloudFront, GitHub Actions,
-                  SAM, and CloudFormation.
-                </li>
-                <li>
-                  <strong>Production and AI:</strong> Supported PII/PHI validation,
-                  ServiceNow automation, CloudWatch/Splunk logging, voice-bot data prep,
-                  Claude-assisted testing, and RAG-based learning systems.
-                </li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span>Jun 2023 - Aug 2023</span>
-              <span>Noida, India</span>
-            </div>
-            <div class="timeline-content">
-              <h3>Bharat Heavy Electricals Limited</h3>
-              <p class="role">Cyber SOC Intern</p>
-              <p>
-                Monitored cybersecurity incidents and anomalies in a Network Operations
-                Center environment, supported ERP sandbox testing, and assisted with
-                incident documentation and response planning.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span>Jun 2023</span>
-              <span>New Delhi, India</span>
-            </div>
-            <div class="timeline-content">
-              <h3>IFSO, Delhi Police</h3>
-              <p class="role">Cyber Security Intern</p>
-              <p>
-                Worked on cyber-awareness and digital forensics learning activities,
-                including data analysis, incident reporting, and research on security tools.
-              </p>
-            </div>
-          </article>
+        <div class="release-stages">
+          <details open><summary><span>01</span> Review the code</summary><p>I integrated Checkmarx with GitHub Actions and worked with static analysis and secret scanning as part of application security checks.</p></details>
+          <details><summary><span>02</span> Test business flows</summary><p>I wrote Playwright tests and ran them in a local test environment before each deployment to check the workflows users rely on.</p></details>
+          <details><summary><span>03</span> Deploy to AWS</summary><p>I configured OIDC for GitHub deployments and set up IAM roles and policies for AWS access.</p></details>
+          <details><summary><span>04</span> Protect and monitor</summary><p>I used Wiz for vulnerability scanning and worked with AWS WAF, logs, and alarms. The application also enforces roles and scans submitted documents.</p></details>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section skills-section" id="skills">
-        <div class="section-heading">
-          <p class="eyebrow">Skills</p>
-          <h2>Tools I use to build, ship, and support production systems.</h2>
-        </div>
-
-        <div class="skill-groups">
-          <article>
-            <div class="skill-title">
-              <img src="https://cdn.simpleicons.org/python/3776AB" alt="" />
-              <h3>Languages</h3>
-            </div>
-            <div class="tags">
-              <span>Python</span><span>SQL</span><span>PySpark</span><span>HTML</span><span>R</span><span>C/C++</span>
-            </div>
-          </article>
-          <article>
-            <div class="skill-title">
-              <img src="assets/aws-icons/Arch_AWS-Glue_64.svg" alt="" />
-              <h3>AWS & Data</h3>
-            </div>
-            <div class="tags">
-              <span>Amazon S3</span><span>AWS Glue</span><span>AWS Lambda</span><span>Amazon Redshift</span><span>Aurora PostgreSQL</span><span>IAM</span><span>CloudWatch</span>
-            </div>
-          </article>
-          <article>
-            <div class="skill-title">
-              <img src="https://cdn.simpleicons.org/fastapi/009688" alt="" />
-              <h3>Backend & DevOps</h3>
-            </div>
-            <div class="tags">
-              <span>FastAPI</span><span>React</span><span>ECS Fargate</span><span>CloudFront</span><span>GitHub Actions</span><span>SAM</span><span>CloudFormation</span>
-            </div>
-          </article>
-          <article>
-            <div class="skill-title">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" alt="" />
-              <h3>Enterprise Integrations</h3>
-            </div>
-            <div class="tags">
-              <span>Salesforce</span><span>Workday</span><span>ServiceNow</span><span>Azure AD</span><span>SharePoint</span><span>Microsoft Graph API</span>
-            </div>
-          </article>
-          <article>
-            <div class="skill-title">
-              <img src="https://cdn.simpleicons.org/splunk/000000" alt="" />
-              <h3>Security & Monitoring</h3>
-            </div>
-            <div class="tags">
-              <span>Splunk</span><span>RBAC</span><span>PII/PHI</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span><span>Kali Linux</span>
-            </div>
-          </article>
-          <article>
-            <div class="skill-title">
-              <img src="https://cdn.simpleicons.org/anthropic/191919" alt="" />
-              <h3>GenAI & AI Tooling</h3>
-            </div>
-            <div class="tags">
-              <span>Claude</span><span>Generative AI</span><span>RAG Systems</span><span>AI-assisted Testing</span><span>Knowledge Bases</span><span>Prompting</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="projects">
-        <div class="section-heading">
-          <p class="eyebrow">Projects</p>
-          <h2>Selected work across web, data, automation, and hardware.</h2>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <img src="assets/project-1.png" alt="DevSearch project preview" />
-            <div>
-              <span class="project-type">Django Platform</span>
-              <h3>DevSearch</h3>
-              <div class="logo-stack" aria-label="Technologies used">
-                <img src="https://cdn.simpleicons.org/django/092E20" alt="Django" />
-                <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" />
-                <img src="assets/aws-icons/Arch_Amazon-Simple-Storage-Service_64.svg" alt="Amazon S3" />
-              </div>
-              <p>
-                Developer project showcase with profiles, messaging, ranking, PostgreSQL,
-                Amazon S3, and Render deployment.
-              </p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img src="assets/project-2.png" alt="Real estate prediction project preview" />
-            <div>
-              <span class="project-type">Machine Learning</span>
-              <h3>Real Estate Price Prediction</h3>
-              <div class="logo-stack" aria-label="Technologies used">
-                <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />
-                <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="Scikit-learn" />
-                <img src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas" />
-              </div>
-              <p>
-                Web application that estimates property values from input features using
-                Python, preprocessing, model training, and deployment workflows.
-              </p>
-            </div>
-          </article>
-          <article class="project-card">
-            <img src="assets/project-3.png" alt="TNP alerts automation preview" />
-            <div>
-              <span class="project-type">Automation</span>
-              <h3>TNP Alerts</h3>
-              <div class="logo-stack" aria-label="Technologies used">
-                <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />
-                <img src="https://cdn.simpleicons.org/googlecloud/4285F4" alt="Google Cloud" />
-                <img src="https://cdn.simpleicons.org/twilio/F22F46" alt="Twilio" />
-              </div>
-              <p>
-                Python utility for WhatsApp placement alerts using Google Cloud, Twilio,
-                and automatic deadline creation in Google Calendar.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section credentials-section">
-        <div class="section-heading">
-          <p class="eyebrow">Credentials</p>
-          <h2>Verified credentials.</h2>
-        </div>
-
-        <div class="credentials-board">
-          <a class="credential-card primary-credential" href="https://www.credly.com/badges/ba6f22f3-048a-4d1f-8f14-e2032d780fbf" target="_blank" rel="noreferrer">
-            <div class="credential-icon">
-              <img src="assets/aws-icons/Arch_AWS-Lambda_64.svg" alt="" />
-            </div>
-            <div>
-              <span>Cloud Certification</span>
-              <h3>AWS Certified Developer - Associate</h3>
-              <p>Validates AWS application development, deployment, security, and operational knowledge.</p>
-            </div>
-            <strong>2026</strong>
-          </a>
-
-          <a class="credential-card" href="assets/databricks-certification.pdf" target="_blank" rel="noreferrer">
-            <div class="credential-icon">
-              <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="" />
-            </div>
-            <div>
-              <span>Data Platform</span>
-              <h3>Databricks E1 Certification</h3>
-              <p>Enterprise training credential through Tata Consultancy Services.</p>
-            </div>
-            <strong>2026</strong>
-          </a>
-
-          <a class="credential-card" href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-T1YI6Q28BP.png" target="_blank" rel="noreferrer">
-            <div class="credential-icon">
-              <img src="https://cdn.simpleicons.org/tryhackme/212C42" alt="" />
-            </div>
-            <div>
-              <span>Security</span>
-              <h3>TryHackMe Advent of Cyber</h3>
-              <p>Hands-on cybersecurity practice across fundamentals, investigation, and defensive concepts.</p>
-            </div>
-            <strong>2024</strong>
-          </a>
-
-          <a class="credential-card" href="https://www.udemy.com/certificate/UC-3fd647f8-7d03-4aad-b164-1eeabe7109f2/" target="_blank" rel="noreferrer">
-            <div class="credential-icon">
-              <img src="https://cdn.simpleicons.org/django/092E20" alt="" />
-            </div>
-            <div>
-              <span>Backend</span>
-              <h3>Python Django Complete Course</h3>
-              <p>Project-focused backend development and web application training.</p>
-            </div>
-            <strong>2024</strong>
-          </a>
-
-          <a class="credential-card achievement-card" href="https://ijrar.org/papers/IJRAR24B2282.pdf" target="_blank" rel="noreferrer">
-            <div class="credential-icon text-icon">ML</div>
-            <div>
-              <span>Publication</span>
-              <h3>Machine Learning in Real Estate</h3>
-              <p>Published research in the International Journal of Research and Analytical Review.</p>
-            </div>
-            <strong>Apr 2024</strong>
-          </a>
-
-          <article class="credential-card achievement-card">
-            <div class="credential-icon text-icon">81</div>
-            <div>
-              <span>Assessment</span>
-              <h3>TCS National Qualifier Test</h3>
-              <p>Scored 81.51% in the IT track.</p>
-            </div>
-            <strong>Apr 2024</strong>
-          </article>
-
-          <article class="credential-card">
-            <div class="credential-icon text-icon">R</div>
-            <div>
-              <span>Data Analytics</span>
-              <h3>Foundation of R Software</h3>
-              <p>NPTEL training covering R programming foundations for analysis workflows.</p>
-            </div>
-            <strong>2023</strong>
-          </article>
-
-          <a class="credential-card" href="https://www.credly.com/badges/a5c55808-2981-49f7-b4d0-d3738d425ec3?source=linked_in_profile" target="_blank" rel="noreferrer">
-            <div class="credential-icon">
-              <img src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="" />
-            </div>
-            <div>
-              <span>Cybersecurity</span>
-              <h3>Cisco Introduction to Cyber Security</h3>
-              <p>Credential covering cybersecurity fundamentals, threats, and defensive concepts.</p>
-            </div>
-            <strong>2021</strong>
-          </a>
-
-          <a class="credential-card" href="https://insidesherpa.s3.amazonaws.com/completion-certificates/Goldman%20Sachs/NPdeQ43o8P9HJmJzg_Goldman%20Sachs_qRQ7wnxfprejFTxKb_1631139349956_completion_certificate.pdf" target="_blank" rel="noreferrer">
-            <div class="credential-icon text-icon">GS</div>
-            <div>
-              <span>Security Program</span>
-              <h3>Goldman Sachs Engineering Virtual Program</h3>
-              <p>Completed practical security task work focused on cracking leaked passwords.</p>
-            </div>
-            <strong>2021</strong>
-          </a>
-        </div>
-      </section>
-
-      <section class="contact-section" id="contact">
+    <section class="automation" aria-labelledby="automation-title">
+      <div class="wrap automation-layout">
         <div>
-          <p class="eyebrow">Contact</p>
-          <h2>Let’s build reliable data and cloud systems.</h2>
-          <p>
-            I am open to software engineering, data engineering, cloud engineering,
-            and security-aware backend roles.
-          </p>
+          <p class="eyebrow">Workflow automation</p>
+          <h2 id="automation-title">From Salesforce to <em>SharePoint.</em></h2>
+          <p>I built an export workflow that turns custom Salesforce views into PowerPoint decks and delivers them with controlled access in SharePoint.</p>
         </div>
-        <div class="contact-actions">
-          <a class="button primary" href="mailto:jatinjangid.work@gmail.com">Email Me</a>
-          <a class="button secondary" href="https://www.linkedin.com/in/jatinjangid17/" target="_blank" rel="noreferrer">
-            LinkedIn
+        <div class="flow" id="export-demo">
+          <div class="flow-heading"><span>Sample export trace</span><button id="play-export" type="button" hidden>Play trace <span aria-hidden="true">▷</span></button></div>
+          <ol aria-label="Export workflow">
+            <li><span>01</span>Salesforce <small>Export request</small></li>
+            <li><span>02</span>SQS &amp; Lambda <small>Export processing</small></li>
+            <li><span>03</span>Microsoft Graph <small>SharePoint delivery</small></li>
+          </ol>
+          <p class="flow-output" id="export-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ai-practice" id="ai" aria-labelledby="ai-practice-title">
+      <div class="wrap ai-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Applied AI</p>
+          <h2 id="ai-practice-title">Put AI to <em>work.</em></h2>
+          <p>I helped teams set up Claude Code and configure approved connectors under the client’s security policies.</p>
+        </div>
+        <div class="ai-uses">
+          <h3>What the sessions covered</h3>
+          <ul><li><span aria-hidden="true">01</span> Search internal data</li><li><span aria-hidden="true">02</span> Monitor logs</li><li><span aria-hidden="true">03</span> Review pull requests</li></ul>
+          <p><strong>In development</strong> A Claude Sonnet 5.5 project for scientific collaboration, study requests, question banks, and ratings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workshop wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">Earlier projects</p>
+        <h2 id="projects-title">Earlier <em>builds.</em></h2>
+        <a class="plain-link workshop-link" href="https://github.com/JACKJATIN?tab=repositories">Browse my public GitHub repositories ↗</a>
+      </div>
+      <div class="project-grid">
+        <article>
+          <figure><img src="assets/project-1.png" width="1426" height="775" alt="DevSearch developer project interface" loading="lazy"></figure>
+          <div class="project-copy">
+            <span>Django · PostgreSQL · S3</span>
+            <h3>DevSearch</h3>
+            <p>A web app for developers to share projects and find other builders.</p>
+            <a class="plain-link workshop-link" href="https://github.com/JACKJATIN/DevSearch-By-Jack">View DevSearch on GitHub ↗</a>
+          </div>
+        </article>
+        <article>
+          <figure><img src="assets/project-2.png" width="1439" height="774" alt="Real estate price prediction project preview" loading="lazy"></figure>
+          <div class="project-copy">
+            <span>Python · Machine learning</span>
+            <h3>Real Estate Price Prediction</h3>
+            <p>A machine learning project to estimate property prices.</p>
+            <div class="project-links">
+              <a class="plain-link workshop-link" href="https://github.com/JACKJATIN/Real-Estate-Price-Prediction">View code on GitHub ↗</a>
+              <a class="plain-link workshop-link" href="https://ijrar.org/papers/IJRAR24B2282.pdf">Read the research paper ↗</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <figure><img src="assets/project-3.png" width="1600" height="900" alt="TNP Alerts automation project preview" loading="lazy"></figure>
+          <div class="project-copy">
+            <span>Python · Twilio · Google Calendar</span>
+            <h3>TNP Alerts</h3>
+            <p>An automation project for placement notifications and calendar reminders.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="journey blueprint-grid" id="journey" aria-labelledby="journey-title">
+      <div class="wrap journey-layout">
+        <div class="journey-heading">
+          <h2 id="journey-title">Career timeline</h2>
+          <nav class="journey-nav" aria-label="Timeline milestones">
+            <a href="#milestone-security">2023</a><a href="#milestone-nsut">2024</a><a href="#milestone-tcs">2025</a><a href="#milestone-now">Now</a>
+          </nav>
+        </div>
+        <ol class="journey-track">
+          <li id="milestone-security"><div class="milestone-copy"><time datetime="2023">2023</time><h3>Started in cybersecurity</h3><p>Interned in the SOC at BHEL in Noida and explored cybersecurity and forensics with Delhi Police’s IFSO unit.</p></div></li>
+          <li id="milestone-nsut"><div class="milestone-copy"><time datetime="2024">2024</time><h3>Graduated from NSUT</h3><p>Earned a B.Tech in Electronics and Communication Engineering while building projects across web development, automation, and machine learning.</p></div></li>
+          <li id="milestone-tcs"><div class="milestone-copy"><time datetime="2025-04">2025</time><h3>Joined Tata Consultancy Services</h3><p>Started modernizing production data pipelines for a life sciences client, rebuilding legacy interfaces with Python, PySpark, and AWS Glue.</p></div></li>
+          <li id="milestone-now"><div class="milestone-copy"><span class="timeline-date">Now</span><h3>Own products from design to deployment</h3><p>Build full stack applications and their AWS infrastructure, secure releases, and help teams put approved AI tools to work.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about wrap">
+      <figure class="portrait portrait-layer">
+        <span class="portrait-type" aria-hidden="true">JATIN</span>
+        <img src="assets/jatin-portrait.webp" width="820" height="1002" alt="Jatin Jangid standing in a navy plaid shirt" loading="lazy">
+        <figcaption>Jatin Jangid · New Delhi</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">From the SOC<br>to the <em>full stack.</em></h2>
+        <p>I started with cybersecurity internships at BHEL and Delhi Police. At TCS, I’ve rebuilt enterprise data pipelines and taken full stack products from conversations with scientists and business teams through deployment.</p>
+        <dl class="profile-facts">
+          <div><dt>Education</dt><dd>B.Tech, NSUT Delhi</dd></div>
+          <div><dt>Certification</dt><dd><a href="https://www.credly.com/badges/ba6f22f3-048a-4d1f-8f14-e2032d780fbf">AWS Certified Developer – Associate ↗</a></dd></div>
+        </dl>
+      </div>
+      </div>
+    </section>
+
+    <section class="credentials" id="credentials" aria-labelledby="credentials-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="credentials-title">Certifications &amp; training</h2>
+        </div>
+        <div class="credential-grid">
+          <a class="credential credential-spotlight" href="https://www.credly.com/badges/ba6f22f3-048a-4d1f-8f14-e2032d780fbf">
+            <span aria-hidden="true">AWS</span><small>Amazon Web Services</small>
+            <h3>AWS Certified Developer – Associate</h3><p>Cloud development and deployment.</p>
+            <span class="credential-action">View credential ↗</span>
           </a>
-          <a class="button secondary" href="https://github.com/JACKJATIN" target="_blank" rel="noreferrer">
-            GitHub
+          <a class="credential credential-spotlight" href="https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations">
+            <span aria-hidden="true">AI</span><small>Anthropic</small>
+            <h3>Claude Certified Architect – Foundations</h3><p>Listed on my professional profile.</p>
+            <span class="credential-action">View issuer’s badge description ↗</span>
+          </a>
+          <a class="credential credential-spotlight" href="assets/databricks-certification.pdf">
+            <span aria-hidden="true">DB</span><small>Tata Consultancy Services</small>
+            <h3>Databricks E1 Certification</h3><p>Databricks enterprise training credential.</p>
+            <span class="credential-action">View certificate PDF ↗</span>
+          </a>
+          <a class="credential" href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-T1YI6Q28BP.png">
+            <span aria-hidden="true">THM</span><small>TryHackMe</small>
+            <h3>Advent of Cyber</h3><p>Hands-on cybersecurity training.</p>
+            <span class="credential-action">View certificate ↗</span>
+          </a>
+          <a class="credential" href="https://www.udemy.com/certificate/UC-3fd647f8-7d03-4aad-b164-1eeabe7109f2/">
+            <span aria-hidden="true">DJ</span><small>Udemy</small>
+            <h3>Python Django Complete Course</h3><p>Backend web application development.</p>
+            <span class="credential-action">View certificate ↗</span>
+          </a>
+          <a class="credential" href="https://www.credly.com/badges/a5c55808-2981-49f7-b4d0-d3738d425ec3">
+            <span aria-hidden="true">CC</span><small>Cisco</small>
+            <h3>Introduction to Cyber Security</h3><p>Cybersecurity fundamentals.</p>
+            <span class="credential-action">View credential ↗</span>
+          </a>
+          <a class="credential" href="https://onlinecourses.nptel.ac.in/e-learning/preview/noc23_ma96">
+            <span aria-hidden="true">R</span><small>NPTEL · IIT Kanpur</small>
+            <h3>Foundations of R Software</h3><p>Statistical computing with R.</p>
+            <span class="credential-action">View course ↗</span>
+          </a>
+          <a class="credential" href="https://insidesherpa.s3.amazonaws.com/completion-certificates/Goldman%20Sachs/NPdeQ43o8P9HJmJzg_Goldman%20Sachs_qRQ7wnxfprejFTxKb_1631139349956_completion_certificate.pdf">
+            <span aria-hidden="true">GS</span><small>Goldman Sachs</small>
+            <h3>Engineering Virtual Program</h3><p>Engineering program completion.</p>
+            <span class="credential-action">View certificate PDF ↗</span>
           </a>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <footer class="site-footer">
-      <p>Copyright © 2026 Jatin Jangid. All rights reserved.</p>
-      <a href="#home">Back to top</a>
-    </footer>
-
-    <script src="script.js"></script>
-  </body>
+    <section class="contact blueprint-grid" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <p class="eyebrow"><span class="status-dot"></span> Open to new roles</p>
+        <h2 id="contact-title">Let’s <em>talk.</em></h2>
+        <p>I’m interested in full stack engineering, DevSecOps, and applied AI roles.</p>
+        <a class="primary-button" href="mailto:jatinjangid.work@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+        <div class="contact-links">
+          <a class="plain-link" href="https://github.com/JACKJATIN">GitHub ↗</a>
+          <a class="plain-link" href="https://www.linkedin.com/in/jatinjangid17/">LinkedIn ↗</a>
+          <a class="plain-link" href="assets/JatinJangid_Resume_Updated.pdf">Résumé ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><span>Jatin Jangid</span><a href="#top">Back to top ↑</a></footer>
+</body>
 </html>
