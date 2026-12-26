@@ -17,48 +17,41 @@ document.addEventListener('keydown', event => {
   }
 });
 
-const trace = document.querySelector('#trace');
-const stages = [
-  'Auth0 identifies the vendor. FastAPI checks that their role permits a submission.',
-  'GuardDuty scans the uploaded proposal document before it becomes available for review.',
-  'An authorized reviewer can now access the checked document in the proposal workspace.'
+const proposalSteps = [
+  'Auth0 identifies the vendor. FastAPI and application roles authorize the submission.',
+  'The vendor uploads a proposal. GuardDuty scans the submitted document before review.',
+  'After the scan, role checks release the document to an authorized reviewer.'
 ];
-function showStage() {
-  const index = Number(trace.value) - 1;
-  document.querySelector('#step-number').value = '0' + trace.value + ' / 03';
-  document.querySelector('#trace-description').textContent = stages[index];
-  trace.setAttribute('aria-valuetext', ['Confirm role', 'Scan document', 'Release to reviewer'][index]);
+const proposalTabs = [...document.querySelectorAll('[data-flow-step]')];
+const proposalPrevious = document.querySelector('#trace-previous');
+const proposalNext = document.querySelector('#trace-next');
+let activeProposalStep = 0;
+function showProposalStep(index) {
+  activeProposalStep = Math.max(0, Math.min(proposalSteps.length - 1, index));
+  proposalTabs.forEach((button, position) => {
+    const current = position === activeProposalStep;
+    button.classList.toggle('is-current', current);
+    if (current) button.setAttribute('aria-current', 'step');
+    else button.removeAttribute('aria-current');
+  });
+  document.querySelector('#step-number').textContent = `${String(activeProposalStep + 1).padStart(2, '0')} / 03`;
+  document.querySelector('#trace-description').textContent = proposalSteps[activeProposalStep];
+  proposalPrevious.disabled = activeProposalStep === 0;
+  proposalNext.disabled = activeProposalStep === proposalSteps.length - 1;
+  proposalNext.textContent = activeProposalStep === proposalSteps.length - 1 ? 'Review complete' : 'Next step →';
 }
-trace.addEventListener('input', showStage);
-showStage();
+proposalTabs.forEach(button => button.addEventListener('click', () => showProposalStep(Number(button.dataset.flowStep))));
+proposalPrevious.addEventListener('click', () => showProposalStep(activeProposalStep - 1));
+proposalNext.addEventListener('click', () => showProposalStep(activeProposalStep + 1));
+showProposalStep(0);
 
 const preference = matchMedia('(prefers-reduced-motion: reduce)');
-const pause = document.querySelector('#pause');
-let paused = preference.matches;
-function syncMotion() {
-  document.body.classList.toggle('motion-paused', paused);
-  for (const svg of document.querySelectorAll('svg.ir-art')) {
-    if (paused) svg.pauseAnimations?.();
-    else svg.unpauseAnimations?.();
-  }
-  pause.hidden = preference.matches;
-  pause.setAttribute('aria-pressed', String(paused));
-}
-pause.addEventListener('click', () => {
-  paused = !paused;
-  syncMotion();
-});
-preference.addEventListener('change', () => {
-  paused = preference.matches;
-  syncMotion();
-});
-syncMotion();
 
 for (const lane of document.querySelectorAll('.flow-lane')) {
   const steps = [...lane.querySelectorAll('li')];
   const sheet = lane.closest('.system-sheet');
-  const drawingStages = sheet?.querySelector('.flow-lane') === lane
-    ? [...sheet.querySelectorAll('.machine-route li')]
+  const drawingStages = lane.previousElementSibling?.classList.contains('lane-map')
+    ? [...lane.previousElementSibling.querySelectorAll('.machine-route li')]
     : [];
   const traceButton = document.createElement('button');
   traceButton.type = 'button';
@@ -75,7 +68,7 @@ for (const lane of document.querySelectorAll('.flow-lane')) {
       if (position === index) step.setAttribute('aria-current', 'step');
       else step.removeAttribute('aria-current');
     });
-    if (index < steps.length - 1 && !preference.matches && !paused) {
+    if (index < steps.length - 1 && !preference.matches) {
       timer = setTimeout(() => show(index + 1), 750);
     } else {
       traceButton.textContent = 'Replay flow';
@@ -83,6 +76,13 @@ for (const lane of document.querySelectorAll('.flow-lane')) {
   }
   traceButton.addEventListener('click', () => {
     clearTimeout(timer);
-    show(preference.matches || paused ? steps.length - 1 : 0);
+    show(preference.matches ? steps.length - 1 : 0);
+  });
+}
+
+const sampleRange = document.querySelector('#sample-range');
+if (sampleRange) {
+  sampleRange.addEventListener('input', () => {
+    document.querySelector('#range-output').value = Number(sampleRange.value).toLocaleString();
   });
 }
