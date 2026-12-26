@@ -284,3 +284,230 @@ html { scroll-padding-top: calc(var(--ir-nav-h) + var(--ir-space-4)); }
 .security-journey .ir-cell h4 { margin: var(--ir-space-3) 0; }
 .security-journey .ir-cell__text { color: var(--ir-text); }
 @media (max-width: 760px) { .security-journey__head { grid-template-columns: 1fr; gap: var(--ir-space-3); } }
+
+/* Wider content stage and calmer reading surfaces. */
+.ir-wrap { width: 100%; max-width: min(1760px, 100vw); }
+.ir-head .ir-lead { max-width: none; width: 100%; box-sizing: border-box; padding: var(--ir-space-4) var(--ir-space-5); border: 1px solid var(--ir-rule); background: var(--ir-paper); color: var(--ir-text); }
+.infra-summary { max-width: none; }
+.infra-inventory { width: 100%; }
+.service-list { width: 100%; box-sizing: border-box; align-items: center; }
+.service-list span { max-width: 100%; min-width: 0; line-height: 1.4; }
+
+/* A compact day/night control stays beside the section navigation. */
+.theme-toggle { min-height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: var(--ir-space-2); padding: 0 var(--ir-space-3); border: 1px solid var(--ir-rule-strong); border-radius: var(--ir-radius); background: var(--ir-paper); color: var(--ir-text); font: 600 var(--ir-text-small)/1 var(--ir-font-text); cursor: pointer; transition: color .2s, background-color .2s, border-color .2s, transform .2s; }
+.theme-toggle:hover { color: var(--ir-ink); border-color: var(--ir-ink); transform: translateY(-1px); }
+.theme-toggle > span:first-child { font-size: 20px; line-height: 1; }
+.theme-toggle:focus-visible { outline: 2px solid var(--ir-signal); outline-offset: 3px; }
+
+/* One small telemetry panel changes from healthy data flow to a blocked probe at night. */
+.security-pulse { position: absolute; z-index: 3; right: 2%; bottom: 2%; width: min(315px, 48%); padding: var(--ir-space-3) var(--ir-space-4); border: 1px solid var(--ir-rule-strong); background: var(--ir-paper); color: var(--ir-text); }
+.security-pulse__label { display: block; margin-bottom: var(--ir-space-2); color: var(--ir-muted); font: 600 var(--ir-text-micro) var(--ir-font-mono); letter-spacing: .08em; }
+.security-pulse__track { min-height: 28px; position: relative; display: flex; align-items: center; justify-content: space-between; gap: var(--ir-space-2); padding-left: 12%; }
+.security-pulse__track::before { content: ''; position: absolute; z-index: 0; left: 0; right: 0; top: 50%; border-top: 1px dashed var(--ir-rule-strong); }
+.security-pulse__track b, .security-pulse__track em { z-index: 1; padding: 4px 6px; border: 1px solid var(--ir-rule); background: var(--ir-paper); font: 600 10px var(--ir-font-mono); font-style: normal; white-space: nowrap; }
+.security-pulse__track b { border-color: var(--route-ink, #087772); color: var(--route-ink, #087772); }
+.security-pulse__track em { color: var(--route-ink, #087772); }
+.security-pulse__packet { position: absolute; z-index: 2; top: calc(50% - 3px); left: 0; width: 7px; height: 7px; border-radius: 50%; background: #168b83; animation: pulse-healthy 3.4s ease-in-out infinite; }
+.pulse-night { display: none; }
+@keyframes pulse-healthy { 0% { left: 0; opacity: 0; } 12% { opacity: 1; } 72% { left: 74%; opacity: 1; } 85%,100% { left: 82%; opacity: 0; } }
+
+/* Release practices use the full reading width in a balanced two-column grid. */
+.ir-faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ir-space-4); width: 100%; }
+.ir-faq details { width: 100%; min-width: 0; box-sizing: border-box; border: 1px solid var(--ir-rule); }
+.ir-faq details p { width: 100%; max-width: none; box-sizing: border-box; margin: 0; }
+.ir-faq summary { min-height: 64px; display: flex; align-items: center; gap: var(--ir-space-3); padding: var(--ir-space-4) var(--ir-space-5); }
+.ir-faq summary span { flex: 0 0 auto; }
+
+/* Schematic surfaces keep their colored service marks visible in both themes. */
+.lagoon { --route-ink: #087772; --route-tint: #e2f5ee; --route-side: #a0d6c5; }
+.cobalt { --route-ink: #3059af; --route-tint: #e9efff; --route-side: #acc5ef; }
+.orchid { --route-ink: #77439b; --route-tint: #f4e9f8; --route-side: #d9b7df; }
+
+/* Night shift: quiet navy surfaces, crisp type and a red blocked-probe animation. */
+.ir[data-theme="night"] {
+  color-scheme: dark;
+  --ir-paper: #0c121b;
+  --ir-grid-line: #1b2937;
+  --ir-panel: #131d29;
+  --ir-paper-glass: rgba(12, 18, 27, .95);
+  --ir-ink: #f3f7fb;
+  --ir-text: #d8e1eb;
+  --ir-muted: #aab8c7;
+  --ir-faint: #9baaba;
+  --ir-ghost: #aebaca;
+  --ir-rule: #293746;
+  --ir-rule-strong: #46586a;
+  --ir-rule-ink: #e0e8f0;
+  --ir-draw: #9aabbb;
+  --ir-draw-soft: #65798c;
+  --ir-draw-dark: #d0dbe5;
+  --ir-face-top: #192737;
+  --ir-face-front: #142130;
+  --ir-face-side: #101a27;
+  --ir-recess: #0d1721;
+  --ir-port: #536577;
+  --ir-led-off: #465565;
+  --ir-signal: #ff684e;
+  --ir-signal-deep: #ff846e;
+  --ir-signal-pale: #6d342d;
+  --ir-signal-wash: #341d20;
+  --ir-on-signal: #fff;
+  background-color: var(--ir-paper);
+}
+.ir[data-theme="night"] .lagoon { --route-ink: #70d9c7; --route-tint: #142c2b; --route-side: #24524e; }
+.ir[data-theme="night"] .cobalt { --route-ink: #8cb2ff; --route-tint: #18263c; --route-side: #2a4165; }
+.ir[data-theme="night"] .orchid { --route-ink: #d5a3f5; --route-tint: #2a2038; --route-side: #58416f; }
+.ir[data-theme="night"] .ir-nav,
+.ir[data-theme="night"] .ir-nav__links,
+.ir[data-theme="night"] .ir-nav__more,
+.ir[data-theme="night"] .ir-faq details,
+.ir[data-theme="night"] .ir-faq details p,
+.ir[data-theme="night"] .machine-map figcaption,
+.ir[data-theme="night"] .project-card,
+.ir[data-theme="night"] .system-sheet,
+.ir[data-theme="night"] .ir-cell,
+.ir[data-theme="night"] .ir-close,
+.ir[data-theme="night"] .ir-head .ir-lead,
+.ir[data-theme="night"] .proposal-step,
+.ir[data-theme="night"] .proposal-walkthrough > #trace-description { background-color: var(--ir-paper); color: var(--ir-text); }
+.ir[data-theme="night"] .machine-front { fill: var(--route-tint); }
+.ir[data-theme="night"] .machine-side,
+.ir[data-theme="night"] .panel-bay { fill: var(--route-side); }
+.ir[data-theme="night"] .machine-top { fill: #1b2a39; }
+.ir[data-theme="night"] .security-pulse { border-color: #596a7b; background: #101a26; }
+.ir[data-theme="night"] .security-pulse__packet { background: var(--ir-signal); animation: pulse-blocked 2.8s cubic-bezier(.35,.05,.6,1) infinite; }
+.ir[data-theme="night"] .security-pulse__track b { border-color: var(--ir-signal); color: #ff8b78; }
+.ir[data-theme="night"] .security-pulse__track em.pulse-day { display: none; }
+.ir[data-theme="night"] .security-pulse__track em.pulse-night { display: inline-block; border-color: #78352e; background: #24181c; color: #ff9a87; }
+@keyframes pulse-blocked { 0% { left: 0; opacity: 0; } 12% { opacity: 1; } 42% { left: 43%; opacity: 1; } 52%,70% { left: 43%; opacity: 1; transform: scale(1.35); } 84%,100% { left: 0; opacity: 0; transform: scale(.8); } }
+.ir[data-theme="night"] .ir-btn--line:hover,
+.ir[data-theme="night"] .ir-nav__end .ir-btn--line:hover { background: #f3f7fb; color: #0c121b; }
+
+/* Scroll reveals and hover lift respect reduced-motion preferences. */
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease var(--reveal-delay, 0ms), transform .72s cubic-bezier(.2,.7,.2,1) var(--reveal-delay, 0ms); }
+  .scroll-reveal.is-visible { opacity: 1; transform: translateY(0); }
+  .system-sheet { transition: border-color .3s, transform .4s cubic-bezier(.2,.7,.2,1); }
+  .system-sheet:hover { transform: translateY(-2px); }
+  .credential { transition: border-color .25s, transform .35s cubic-bezier(.2,.7,.2,1), background-color .25s; }
+  .credential:hover { transform: translateY(-3px); border-color: var(--ir-rule-strong); }
+}
+
+/* Keep architectural drawings compact instead of stacking four large panels on phones. */
+@media (max-width: 760px) {
+  .ir-wrap { padding-inline: clamp(16px, 4vw, 24px); }
+  .ir-nav__end > .ir-btn { display: none; }
+  .ir-nav__links a[href="#contact"] { display: block; }
+  .theme-toggle { width: 42px; min-width: 42px; padding: 0; }
+  .theme-toggle__text { display: none; }
+  .ir-head .ir-lead { padding: var(--ir-space-4); }
+  .ir-faq { grid-template-columns: minmax(0,1fr); }
+  .proposal-step-tabs { grid-template-columns: minmax(0,1fr); }
+  .proposal-step { min-height: 0; grid-template-columns: auto minmax(0,1fr); align-items: center; column-gap: var(--ir-space-3); }
+  .proposal-step .ir-num { grid-row: span 2; }
+  .proposal-step strong, .proposal-step small { grid-column: 2; }
+  .lane-map .machine-route { grid-template-columns: minmax(0,1fr); gap: 0; padding: var(--ir-space-3); }
+  .lane-map .machine-route li { display: grid; grid-template-columns: minmax(64px, 88px) minmax(0,1fr); grid-template-rows: auto auto; gap: 2px var(--ir-space-3); align-items: center; text-align: left; padding: var(--ir-space-2) 0; }
+  .lane-map .machine-art { grid-column: 1; grid-row: 1 / span 2; height: 76px; max-height: 76px; }
+  .lane-map .machine { width: 100%; height: 76px; max-height: 76px; object-fit: contain; }
+  .lane-map .machine-route strong { grid-column: 2; min-height: 0; justify-content: flex-start; flex-wrap: wrap; font-size: var(--ir-text-small); }
+  .lane-map .machine-route small { grid-column: 2; font-size: 12px; }
+  .lane-map .machine-route li:not(:last-child) .machine-art::after { left: 50%; top: 96%; height: 16%; width: 0; border: 0; border-left: 1px dashed var(--route-ink); }
+  .lane-map .machine-route li:not(:last-child) .machine-art::before { left: calc(50% - 2px); top: 96%; animation-name: bus-down; }
+  .security-pulse { right: 1%; bottom: 1%; width: min(285px, 68%); padding: 10px 12px; }
+  .security-pulse__track { min-height: 24px; }
+  .export-metrics { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .export-metrics .ir-spec { min-width: 0; padding: var(--ir-space-4); }
+  .export-metrics .ir-spec__v { display: block; max-width: 100%; font-size: clamp(24px, 7vw, 38px); line-height: 1.08; overflow-wrap: anywhere; }
+  .service-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--ir-space-3); }
+  .service-list span { align-items: flex-start; font-size: 11px; }
+}
+@media (max-width: 390px) {
+  .ir-nav__inner { gap: 8px; }
+  .ir-logo { font-size: 18px; }
+  .ir-nav__end { gap: 8px; }
+  .security-pulse { width: 72%; }
+  .export-metrics { grid-template-columns: minmax(0,1fr); }
+  .service-list { grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ir-hero__art .ir-wire, .hero-walk, .hero-stride, .machine-led, .machine-route li:not(:last-child) .machine-art::before, .security-pulse__packet { animation: none !important; }
+  .scroll-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+
+/* Give short project context a paper-backed reading surface over the grid. */
+#projects .ir-head { align-items: stretch; }
+#projects .ir-head .ir-lead { align-self: stretch; display: flex; align-items: center; min-height: 100%; border-left: 3px solid var(--ir-signal); }
+
+/* Release cards span the complete content track, with two equal columns. */
+#release .ir-wrap > .ir-faq { display: grid; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+#release .ir-faq details { display: flex; min-width: 0; flex-direction: column; }
+#release .ir-faq details p { flex: 1; }
+#release .ir-faq summary { width: 100%; box-sizing: border-box; }
+@media (max-width: 760px) {
+  #release .ir-wrap > .ir-faq { grid-template-columns: minmax(0, 1fr); }
+  #projects .ir-head .ir-lead { min-height: 0; }
+}
+.proposal-complete { margin: var(--ir-space-3) 0 0; padding: var(--ir-space-3) var(--ir-space-4); border: 1px solid var(--ir-route-ink, var(--ir-signal)); background: var(--ir-paper); color: var(--ir-text); }
+.ir[data-theme="night"] .proposal-complete { background: var(--ir-panel); }
+
+/* Hero equipment and cables. */
+.hero-network-cables .ir-wire { stroke: var(--ir-draw-dark); }
+.hero-network-cables .hero-identity-wire { stroke: var(--route-ink); opacity: .75; animation: none; }
+.hero-workstation { --ir-face-front: var(--ir-panel); }
+.hero-gateway { --route-ink: #406bc4; }
+.hero-shield-check { stroke: var(--ir-signal); }
+.ir-hero__art .dm-hero-pic {
+  margin-block-start: clamp(-32px, -2vw, -12px);
+}
+.ir-hero__art .hero-gateway {
+  --ir-face-top: var(--ir-signal-wash);
+  --ir-face-front: var(--ir-signal-pale);
+  --ir-face-side: var(--ir-signal-deep);
+}
+.ir-hero__art :is(#hw1, #hw2, #hw3, #hero-request-route) {
+  stroke: var(--ir-signal-deep);
+}
+.milestone-brands { grid-column: 2; display: flex; flex-wrap: wrap; gap: var(--ir-space-2) var(--ir-space-4); margin-top: var(--ir-space-3); }
+.milestone-brand { display: inline-flex; align-items: center; gap: var(--ir-space-2); }
+.milestone-copy .milestone-brand { align-self: center; }
+.milestone-brand img { box-sizing: content-box; width: 36px; height: 36px; padding: var(--ir-space-1); object-fit: contain; background: #fff; border: 1px solid var(--ir-rule); }
+#milestone-tcs .milestone-brand img, #milestone-now .milestone-brand img { width: 80px; }
+@media (max-width: 420px) {
+  .milestone-copy { grid-template-columns: minmax(0, 1fr); row-gap: var(--ir-space-2); }
+  .milestone-copy p, .milestone-brands { grid-column: 1; margin-top: 0; }
+}
+
+/* Put the component cards in their own grid below the drawing. */
+.dm-hero-pic { overflow: hidden; }
+.hero-map-pins circle { fill: var(--ir-paper); stroke: var(--ir-signal); stroke-width: 1.5; }
+.hero-map-pins text { text-anchor: middle; font: 600 12px var(--ir-font-mono); fill: var(--ir-ink); }
+.hero-map-key {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 1px;
+  margin: var(--ir-space-3) 0;
+  padding: 1px;
+  background: var(--ir-rule);
+  list-style: none;
+}
+.hero-map-key li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ir-space-2);
+  min-width: 0;
+  padding: var(--ir-space-3);
+  background: var(--ir-paper);
+  overflow-wrap: anywhere;
+}
+.hero-map-key .ir-num { flex: none; }
+.hero-map-key strong, .hero-map-key small { display: block; }
+.hero-map-key strong { color: var(--ir-ink); }
+.hero-map-key small { color: var(--ir-text); }
+.ir-hero__art .security-pulse { position: static; width: min(100%, 315px); margin-block-start: var(--ir-space-3); }
+@media (max-width: 760px) {
+  .ir-hero__art .dm-hero-pic { margin-block-start: 0; }
+}
+@media (min-width: 761px) {
+  .ir-hero__art { margin-inline-end: 0; }
+}
