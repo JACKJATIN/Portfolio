@@ -274,3 +274,13 @@ html { scroll-padding-top: calc(var(--ir-nav-h) + var(--ir-space-4)); }
 
 /* Portfolio pages use more of the viewport than the 1280px kit examples. */
 .ir-wrap { max-width: min(1760px, 96vw); }
+
+.security-journey { margin-top: var(--ir-space-7); }
+.security-journey__head { display: grid; grid-template-columns: minmax(0,1fr) minmax(16rem,.8fr); align-items: end; gap: var(--ir-space-6); margin-bottom: var(--ir-space-5); }
+.security-journey__head .ir-index { margin-bottom: var(--ir-space-3); }
+.security-journey__head > p { max-width: 52ch; line-height: 1.65; }
+.security-journey .ir-cells { margin-bottom: var(--ir-space-5); }
+.security-journey .ir-cell { background: var(--ir-paper); }
+.security-journey .ir-cell h4 { margin: var(--ir-space-3) 0; }
+.security-journey .ir-cell__text { color: var(--ir-text); }
+@media (max-width: 760px) { .security-journey__head { grid-template-columns: 1fr; gap: var(--ir-space-3); } }
