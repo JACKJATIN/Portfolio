@@ -271,3 +271,6 @@ html { scroll-padding-top: calc(var(--ir-nav-h) + var(--ir-space-4)); }
 .export-metrics .ir-spec { background: var(--ir-paper); }
 @media (max-width: 760px) { .proposal-step-tabs { grid-template-columns: 1fr; } .proposal-step { min-height: 0; grid-template-columns: auto 1fr; align-items: center; } .proposal-step small { grid-column: 2; } .export-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (prefers-reduced-motion: reduce) { .proposal-step { transition: none; } }
+
+/* Portfolio pages use more of the viewport than the 1280px kit examples. */
+.ir-wrap { max-width: min(1760px, 96vw); }
