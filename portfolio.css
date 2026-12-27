@@ -566,3 +566,5 @@ html { scroll-padding-top: calc(var(--ir-nav-h) + var(--ir-space-4)); }
 @media (max-width: 760px) {
   .devsearch-feature { grid-template-columns: minmax(0, 1fr); }
 }
+
+.gharwise-card { margin-block-end: var(--ir-space-5); }
