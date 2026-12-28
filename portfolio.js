@@ -17,10 +17,48 @@ document.addEventListener('keydown', event => {
   }
 });
 
+const primaryLinks = [...navigation.querySelectorAll('.ir-nav__links a[href^="#"]')];
+const navigationSections = primaryLinks.map(link => ({
+  link,
+  section: document.getElementById(link.hash.slice(1))
+})).filter(({ section }) => section);
+
+document.addEventListener('click', event => {
+  if (!navigation.contains(event.target)) setMenu(false);
+});
+
+let navigationFrame = 0;
+let currentSectionLink;
+function updateNavigation() {
+  navigationFrame = 0;
+  const readingLine = navigation.offsetHeight + 72;
+  let current;
+  for (const { link, section } of navigationSections) {
+    if (section.getBoundingClientRect().top <= readingLine) current = link;
+  }
+  const pageHeight = document.documentElement.scrollHeight;
+  const scrollRange = pageHeight - window.innerHeight;
+  if (scrollRange > 0 && window.scrollY >= scrollRange - 2) {
+    current = navigationSections.at(-1)?.link;
+  }
+  if (currentSectionLink !== current) {
+    currentSectionLink?.removeAttribute('aria-current');
+    current?.setAttribute('aria-current', 'location');
+    currentSectionLink = current;
+  }
+}
+function scheduleNavigationUpdate() {
+  if (!navigationFrame) navigationFrame = requestAnimationFrame(updateNavigation);
+}
+window.addEventListener('scroll', scheduleNavigationUpdate, { passive: true });
+window.addEventListener('resize', scheduleNavigationUpdate);
+window.addEventListener('load', scheduleNavigationUpdate, { once: true });
+scheduleNavigationUpdate();
+
 const proposalSteps = [
   'The vendor signs in with Auth0. FastAPI checks whether their role allows them to submit a proposal.',
-  'The vendor uploads a proposal to S3. GuardDuty scans the document before it reaches review.',
-  'Once the scan clears, only a reviewer with the right role can open the proposal.'
+  'The vendor uploads the proposal to S3 quarantine. GuardDuty scans the document before it reaches review.',
+  'After a clean scan, EventBridge triggers Lambda to move the file into the S3 review area. FastAPI checks the reviewer’s role before granting access.'
 ];
 const proposalTabs = [...document.querySelectorAll('[data-flow-step]')];
 const proposalPrevious = document.querySelector('#trace-previous');
@@ -69,32 +107,48 @@ for (const lane of document.querySelectorAll('.flow-lane')) {
   const route = lane.querySelector('.lane-map .machine-route');
   if (!route) continue;
   const steps = [...route.querySelectorAll(':scope > li')];
-  const drawingStages = steps;
+  if (!steps.length) continue;
   const flowName = lane.querySelector('.lane-map figcaption')?.textContent.trim() || 'architecture';
   const traceButton = document.createElement('button');
   traceButton.type = 'button';
   traceButton.className = 'ir-btn ir-btn--line ir-btn--sm';
   traceButton.textContent = 'Trace flow';
-  traceButton.setAttribute('aria-label', 'Trace ' + flowName);
-  lane.append(traceButton);
+  traceButton.title = flowName;
+  const status = document.createElement('span');
+  status.className = 'flow-trace-status';
+  status.setAttribute('role', 'status');
+  lane.append(traceButton, status);
+
   let timer;
-  function show(index) {
-    drawingStages.forEach((stage, position) => {
-      stage.classList.toggle('is-traced', position === index);
-    });
+  let activeStep = -1;
+  function showStep(index) {
+    activeStep = index;
     steps.forEach((step, position) => {
-      if (position === index) step.setAttribute('aria-current', 'step');
+      const current = position === index;
+      step.classList.toggle('is-traced', current);
+      if (current) step.setAttribute('aria-current', 'step');
       else step.removeAttribute('aria-current');
     });
-    if (index < steps.length - 1 && !preference.matches) {
-      timer = setTimeout(() => show(index + 1), 750);
-    } else {
+
+    const stage = steps[index].querySelector('strong').textContent.trim();
+    status.textContent = `${index + 1} of ${steps.length} · ${stage}`;
+    if (index === steps.length - 1) {
       traceButton.textContent = 'Replay flow';
+      return;
+    }
+
+    if (preference.matches) {
+      traceButton.textContent = 'Next stage';
+    } else {
+      traceButton.textContent = 'Restart flow';
+      timer = setTimeout(() => showStep(index + 1), 1000);
     }
   }
+
   traceButton.addEventListener('click', () => {
     clearTimeout(timer);
-    show(preference.matches ? steps.length - 1 : 0);
+    const next = preference.matches ? (activeStep + 1) % steps.length : 0;
+    showStep(next);
   });
 }
 
@@ -126,21 +180,17 @@ themeToggle.addEventListener('click', () => {
   setTheme(next);
 });
 
-if (!preference.matches && 'IntersectionObserver' in window) {
-  const revealItems = document.querySelectorAll('.ir-head, .project-card, .system-sheet, .proposal-walkthrough, .career li, .security-journey, .credential');
-  const revealObserver = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      }
+if ('IntersectionObserver' in window) {
+  const motionObserver = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      target.classList.toggle('ambient-active', isIntersecting);
     }
-  }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
-  revealItems.forEach((item, index) => {
-    item.classList.add('scroll-reveal');
-    item.style.setProperty('--reveal-delay', `${Math.min(index % 4, 3) * 70}ms`);
-    revealObserver.observe(item);
-  });
+  }, { rootMargin: '80px 0px' });
+  document.querySelectorAll('.ir-hero__art, .ir-close__art, .mini-route, .machine-route')
+    .forEach(scene => {
+      scene.classList.add('ambient-scene');
+      motionObserver.observe(scene);
+    });
 }
 
 const sampleRange = document.querySelector('#sample-range');
